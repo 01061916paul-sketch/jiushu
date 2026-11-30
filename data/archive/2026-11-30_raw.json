@@ -15901,31 +15901,6 @@
   },
   {
     "date": 20261130,
-    "filename": "ttd-71404250",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "本所116年度建築物火險、地震險及公共意外責任險",
-      "category": "勞務類812-保險(包括再保險)及退休基金服務，不包括強制性社會安全服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "116-1001",
-    "dept_name": null,
-    "award_amount": null,
-    "budget_amount": null,
-    "unit_id": "A.19.13",
-    "unit_name": "農業部獸醫研究所",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.19.13",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.19.13&job_number=116-1001",
-    "unit_url": "/index/unit/A.19.13",
-    "url": "/index/case/A.19.13/116-1001/20261130/ttd-71404250"
-  },
-  {
-    "date": 20261130,
     "filename": "ttd-71404260",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -16126,31 +16101,6 @@
   },
   {
     "date": 20261130,
-    "filename": "ttd-71404375",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "臺南市裕文國小（含德高國小）116年度午餐運送勞務採購",
-      "category": "勞務類92-教育服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "ywes115A003-1",
-    "dept_name": null,
-    "award_amount": null,
-    "budget_amount": null,
-    "unit_id": "3.95.7.46",
-    "unit_name": "臺南市東區裕文國民小學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.95.7.46",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.95.7.46&job_number=ywes115A003-1",
-    "unit_url": "/index/unit/3.95.7.46",
-    "url": "/index/case/3.95.7.46/ywes115A003-1/20261130/ttd-71404375"
-  },
-  {
-    "date": 20261130,
     "filename": "ttd-71404400",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -16198,31 +16148,6 @@
     "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.9.38.1&job_number=116-C1",
     "unit_url": "/index/unit/3.9.38.1",
     "url": "/index/case/3.9.38.1/116-C1/20261130/ttd-71404416"
-  },
-  {
-    "date": 20261130,
-    "filename": "ttd-71404420",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度修整建運動場地－跑道及中央球場修繕工程委託規劃設計(含監造)技術服務",
-      "category": "勞務類8671-建築服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "Aodi-1151126",
-    "dept_name": null,
-    "award_amount": null,
-    "budget_amount": null,
-    "unit_id": "3.82.7.67",
-    "unit_name": "新北市貢寮區澳底國民小學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.7.67",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.7.67&job_number=Aodi-1151126",
-    "unit_url": "/index/unit/3.82.7.67",
-    "url": "/index/case/3.82.7.67/Aodi-1151126/20261130/ttd-71404420"
   },
   {
     "date": 20261130,
@@ -17023,31 +16948,6 @@
     "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.21&job_number=M1607137",
     "unit_url": "/index/unit/A.21",
     "url": "/index/case/A.21/M1607137/20261130/ttd-71405060"
-  },
-  {
-    "date": 20261130,
-    "filename": "ttd-71405062",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度「一般廢棄物清運案」",
-      "category": "勞務類94-污水及垃圾處理、公共衛生及其他環保服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "M1608059",
-    "dept_name": null,
-    "award_amount": null,
-    "budget_amount": null,
-    "unit_id": "A.21",
-    "unit_name": "衛生福利部",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.21",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.21&job_number=M1608059",
-    "unit_url": "/index/unit/A.21",
-    "url": "/index/case/A.21/M1608059/20261130/ttd-71405062"
   },
   {
     "date": 20261130,
