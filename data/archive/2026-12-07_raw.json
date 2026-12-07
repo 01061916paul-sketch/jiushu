@@ -14873,32 +14873,6 @@
   },
   {
     "date": 20261207,
-    "filename": "ttd-71413625",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "資訊安全管理制度(ISMS)維運暨資安應辦事項輔導",
-      "category": "勞務類842-軟體執行服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "11531",
-    "dept_name": "桃園市政府民政局",
-    "award_amount": null,
-    "budget_amount": 400000,
-    "unit_id": "3.80.2",
-    "unit_name": "桃園市政府民政局",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.80.2",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.80.2&job_number=11531",
-    "unit_url": "/index/unit/3.80.2",
-    "url": "/index/case/3.80.2/11531/20261207/ttd-71413625",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTM2MjU"
-  },
-  {
-    "date": 20261207,
     "filename": "ttd-71413654",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -15858,32 +15832,6 @@
     "unit_url": "/index/unit/3.76.57.95.21",
     "url": "/index/case/3.76.57.95.21/115C011/20261207/ttd-71414168",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTQxNjg"
-  },
-  {
-    "date": 20261207,
-    "filename": "ttd-71414188",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度登記桌行政作業勞務委外",
-      "category": "勞務類911-政府行政服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "M1621213",
-    "dept_name": "秘書處",
-    "award_amount": null,
-    "budget_amount": 832284,
-    "unit_id": "A.21",
-    "unit_name": "衛生福利部",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.21",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.21&job_number=M1621213",
-    "unit_url": "/index/unit/A.21",
-    "url": "/index/case/A.21/M1621213/20261207/ttd-71414188",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTQxODg"
   },
   {
     "date": 20261207,
