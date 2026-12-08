@@ -15341,32 +15341,6 @@
   },
   {
     "date": 20261208,
-    "filename": "ttd-71414786",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度新住民語文教育輔導團參訪增能研習活動採購案",
-      "category": "勞務類641-旅館及其他住宿服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "11512",
-    "dept_name": "桃園市楊梅區上田國民小學",
-    "award_amount": null,
-    "budget_amount": 803000,
-    "unit_id": "3.80.7.72",
-    "unit_name": "桃園市楊梅區上田國民小學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.80.7.72",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.80.7.72&job_number=11512",
-    "unit_url": "/index/unit/3.80.7.72",
-    "url": "/index/case/3.80.7.72/11512/20261208/ttd-71414786",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTQ3ODY"
-  },
-  {
-    "date": 20261208,
     "filename": "ttd-71414796",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -16381,32 +16355,6 @@
   },
   {
     "date": 20261208,
-    "filename": "ttd-71415349",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度消防維護及檢修申報案",
-      "category": "勞務類8676-技術檢定與分析服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "L11607",
-    "dept_name": "臺北市政府環境保護局木柵垃圾焚化廠",
-    "award_amount": null,
-    "budget_amount": 711680,
-    "unit_id": "3.79.15.3",
-    "unit_name": "臺北市政府環境保護局木柵垃圾焚化廠",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.15.3",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.15.3&job_number=L11607",
-    "unit_url": "/index/unit/3.79.15.3",
-    "url": "/index/case/3.79.15.3/L11607/20261208/ttd-71415349",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTUzNDk"
-  },
-  {
-    "date": 20261208,
     "filename": "ttd-71415350",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -17369,32 +17317,6 @@
   },
   {
     "date": 20261208,
-    "filename": "ttd-71415859",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "新北市林口區麗園國民小學116年度學生交通車輛租賃",
-      "category": "勞務類71-陸地運輸服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "11518",
-    "dept_name": "新北市林口區麗園國民小學",
-    "award_amount": null,
-    "budget_amount": 1029000,
-    "unit_id": "3.82.8.52",
-    "unit_name": "新北市林口區麗園國民小學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.8.52",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.8.52&job_number=11518",
-    "unit_url": "/index/unit/3.82.8.52",
-    "url": "/index/case/3.82.8.52/11518/20261208/ttd-71415859",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTU4NTk"
-  },
-  {
-    "date": 20261208,
     "filename": "ttd-71415922",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -17548,32 +17470,6 @@
     "unit_url": "/index/unit/3.97.18",
     "url": "/index/case/3.97.18/1151204D/20261208/ttd-71415979",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTU5Nzk"
-  },
-  {
-    "date": 20261208,
-    "filename": "ttd-71415994",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "114-116年公立國民中小學老舊廁所整修工程計畫(第2批)-第一棟東側1-3樓廁所設計監造委託技術服務",
-      "category": "勞務類8671-建築服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "C0304-11504",
-    "dept_name": "桃園市平鎮區新勢國民小學",
-    "award_amount": null,
-    "budget_amount": 202441,
-    "unit_id": "3.80.7.47",
-    "unit_name": "桃園市平鎮區新勢國民小學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.80.7.47",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.80.7.47&job_number=C0304-11504",
-    "unit_url": "/index/unit/3.80.7.47",
-    "url": "/index/case/3.80.7.47/C0304-11504/20261208/ttd-71415994",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTU5OTQ"
   },
   {
     "date": 20261208,
