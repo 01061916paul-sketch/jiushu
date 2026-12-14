@@ -1,0 +1,3824 @@
+[
+  {
+    "date": 20261215,
+    "filename": "ttd-71426736",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "新北市議會116-118年電話交換總機設備及線路保養維護",
+      "category": "勞務類754-電信相關服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "NTP1151201",
+    "dept_name": "新北市議會",
+    "award_amount": null,
+    "budget_amount": 1116000,
+    "unit_id": "3.84",
+    "unit_name": "新北市議會",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.84",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.84&job_number=NTP1151201",
+    "unit_url": "/index/unit/3.84",
+    "url": "/index/case/3.84/NTP1151201/20261215/ttd-71426736",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3MzY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426804",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "114-116年公立國民中小學老舊廁所整修工程計畫（第2批）(教學行政大樓左側2-3樓) 委託技術服務",
+      "category": "勞務類8672-工程服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "ymjhs-shu115010",
+    "dept_name": "桃園市立楊梅國民中學",
+    "award_amount": null,
+    "budget_amount": 269634,
+    "unit_id": "3.80.5.78",
+    "unit_name": "桃園市立楊梅國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.80.5.78",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.80.5.78&job_number=ymjhs-shu115010",
+    "unit_url": "/index/unit/3.80.5.78",
+    "url": "/index/case/3.80.5.78/ymjhs-shu115010/20261215/ttd-71426804",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY4MDQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426293",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年地籍清理管理系統維護諮詢服務案",
+      "category": "勞務類842-軟體執行服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115DZ-RE1221",
+    "dept_name": "秘書處",
+    "award_amount": null,
+    "budget_amount": 1240000,
+    "unit_id": "3.1",
+    "unit_name": "內政部",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.1",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.1&job_number=115DZ-RE1221",
+    "unit_url": "/index/unit/3.1",
+    "url": "/index/case/3.1/115DZ-RE1221/20261215/ttd-71426293",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYyOTM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426399",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115學年度臺中市幼兒園教育成果園遊會勞務採購",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151211",
+    "dept_name": "臺中市豐原區南陽國民小學",
+    "award_amount": null,
+    "budget_amount": 1314480,
+    "unit_id": "3.87.8.23",
+    "unit_name": "臺中市豐原區南陽國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.87.8.23",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.87.8.23&job_number=1151211",
+    "unit_url": "/index/unit/3.87.8.23",
+    "url": "/index/case/3.87.8.23/1151211/20261215/ttd-71426399",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYzOTk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426409",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度國立海洋生物博物館委託館訊編印",
+      "category": "勞務類96-娛樂,文化,體育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "NMM115074",
+    "dept_name": "國立海洋生物博物館",
+    "award_amount": null,
+    "budget_amount": 1150000,
+    "unit_id": "3.10.79",
+    "unit_name": "國立海洋生物博物館",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.10.79",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.10.79&job_number=NMM115074",
+    "unit_url": "/index/unit/3.10.79",
+    "url": "/index/case/3.10.79/NMM115074/20261215/ttd-71426409",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY0MDk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426553",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "河合鋼琴調音與保養及維護",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115079",
+    "dept_name": "事務組",
+    "award_amount": null,
+    "budget_amount": 448000,
+    "unit_id": "3.92.31",
+    "unit_name": "國立臺灣藝術大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.92.31",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.92.31&job_number=115079",
+    "unit_url": "/index/unit/3.92.31",
+    "url": "/index/case/3.92.31/115079/20261215/ttd-71426553",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY1NTM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426586",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "山葉鋼琴調音與保養及維護",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115080",
+    "dept_name": "事務組",
+    "award_amount": null,
+    "budget_amount": 501600,
+    "unit_id": "3.92.31",
+    "unit_name": "國立臺灣藝術大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.92.31",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.92.31&job_number=115080",
+    "unit_url": "/index/unit/3.92.31",
+    "url": "/index/case/3.92.31/115080/20261215/ttd-71426586",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY1ODY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426310",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "行舍大樓清潔維護採購案",
+      "category": "勞務類874-建築物清潔服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "164-116-B001",
+    "dept_name": "北大路分行",
+    "award_amount": null,
+    "budget_amount": 404444,
+    "unit_id": "A.7.31.1",
+    "unit_name": "臺灣銀行股份有限公司",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.7.31.1",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.7.31.1&job_number=164-116-B001",
+    "unit_url": "/index/unit/A.7.31.1",
+    "url": "/index/case/A.7.31.1/164-116-B001/20261215/ttd-71426310",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYzMTA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426372",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度二林鎮東興及梅芳納骨塔清明、中元、重陽節祭祀法會",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "EL115073",
+    "dept_name": "彰化縣二林鎮公所",
+    "award_amount": null,
+    "budget_amount": 500000,
+    "unit_id": "3.76.47.58",
+    "unit_name": "彰化縣二林鎮公所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.47.58",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.47.58&job_number=EL115073",
+    "unit_url": "/index/unit/3.76.47.58",
+    "url": "/index/case/3.76.47.58/EL115073/20261215/ttd-71426372",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYzNzI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426406",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115學年度六年級戶外教育活動委託服務採購案",
+      "category": "勞務類74-支援及輔助運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151214",
+    "dept_name": "新北市五股區成州國民小學",
+    "award_amount": null,
+    "budget_amount": 1417750,
+    "unit_id": "3.82.8.1",
+    "unit_name": "新北市五股區成州國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.8.1",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.8.1&job_number=1151214",
+    "unit_url": "/index/unit/3.82.8.1",
+    "url": "/index/case/3.82.8.1/1151214/20261215/ttd-71426406",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY0MDY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426421",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "「116年度宜蘭縣大同鄉衛生所辦公廳舍環境清潔維護委外服務」採購案",
+      "category": "勞務類874-建築物清潔服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151222-1000",
+    "dept_name": "宜蘭縣大同鄉衛生所",
+    "award_amount": null,
+    "budget_amount": 250000,
+    "unit_id": "3.76.42.3.3",
+    "unit_name": "宜蘭縣政府衛生局",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.42.3.3",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.42.3.3&job_number=1151222-1000",
+    "unit_url": "/index/unit/3.76.42.3.3",
+    "url": "/index/case/3.76.42.3.3/1151222-1000/20261215/ttd-71426421",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY0MjE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426629",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "外交部南部辦事處清潔維護採購案",
+      "category": "勞務類874-建築物清潔服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "K1151201",
+    "dept_name": "外交部南部辦事處",
+    "award_amount": null,
+    "budget_amount": 423090,
+    "unit_id": "3.3.3",
+    "unit_name": "外交部領事事務局",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.3.3",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.3.3&job_number=K1151201",
+    "unit_url": "/index/unit/3.3.3",
+    "url": "/index/case/3.3.3/K1151201/20261215/ttd-71426629",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY2Mjk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426709",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "臺中高等行政法院 116 年度環境清潔維護勞務採購案",
+      "category": "勞務類874-建築物清潔服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "TCB115-006",
+    "dept_name": "臺中高等行政法院",
+    "award_amount": null,
+    "budget_amount": 1388000,
+    "unit_id": "5.1.2",
+    "unit_name": "臺中高等行政法院",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=5.1.2",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=5.1.2&job_number=TCB115-006",
+    "unit_url": "/index/unit/5.1.2",
+    "url": "/index/case/5.1.2/TCB115-006/20261215/ttd-71426709",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3MDk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426779",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "嘉義縣立東榮國民中學116年度租用通學用(營業、遊覽)大客車",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "DRJH1151125",
+    "dept_name": "嘉義縣立東榮國民中學",
+    "award_amount": null,
+    "budget_amount": 1152000,
+    "unit_id": "3.76.50.96.16",
+    "unit_name": "嘉義縣立東榮國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.50.96.16",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.50.96.16&job_number=DRJH1151125",
+    "unit_url": "/index/unit/3.76.50.96.16",
+    "url": "/index/case/3.76.50.96.16/DRJH1151125/20261215/ttd-71426779",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3Nzk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426300",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度炊事委外（龍山分隊）採購案",
+      "category": "勞務類642-提供食物服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "652711609",
+    "dept_name": "綜合企劃科",
+    "award_amount": null,
+    "budget_amount": 415800,
+    "unit_id": "3.79.57",
+    "unit_name": "臺北市政府消防局",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.57",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.57&job_number=652711609",
+    "unit_url": "/index/unit/3.79.57",
+    "url": "/index/case/3.79.57/652711609/20261215/ttd-71426300",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYzMDA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426509",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年國中教育會考闈場文件印刷與佈置",
+      "category": "勞務類884-附帶於製造業之服務(製造金屬產品、機械及設備除外)",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "NU211511300618",
+    "dept_name": "總務處/採購組",
+    "award_amount": null,
+    "budget_amount": 1220000,
+    "unit_id": "3.9.25",
+    "unit_name": "國立臺灣師範大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.9.25",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.9.25&job_number=NU211511300618",
+    "unit_url": "/index/unit/3.9.25",
+    "url": "/index/case/3.9.25/NU211511300618/20261215/ttd-71426509",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY1MDk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426626",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115學年度科技教育創意實作競賽生活科技組場地佈置暨活動執行",
+      "category": "勞務類879-其他商業服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "NU211512101387",
+    "dept_name": "採購組",
+    "award_amount": null,
+    "budget_amount": 820000,
+    "unit_id": "3.9.25",
+    "unit_name": "國立臺灣師範大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.9.25",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.9.25&job_number=NU211512101387",
+    "unit_url": "/index/unit/3.9.25",
+    "url": "/index/case/3.9.25/NU211512101387/20261215/ttd-71426626",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY2MjY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426506",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "無線網路控制器及軟體維護案",
+      "category": "勞務類845-辦公室機器及設備(包括電腦)之維修服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "D115129",
+    "dept_name": "總務處採購組",
+    "award_amount": null,
+    "budget_amount": 998000,
+    "unit_id": "A.9.6M",
+    "unit_name": "國立陽明交通大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.9.6M",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.9.6M&job_number=D115129",
+    "unit_url": "/index/unit/A.9.6M",
+    "url": "/index/case/A.9.6M/D115129/20261215/ttd-71426506",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY1MDY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426610",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "臺中高等行政法院116年度電子卷證掃描人力1員委外勞務採購案",
+      "category": "勞務類843-資料處理服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "TCB115-007",
+    "dept_name": "臺中高等行政法院",
+    "award_amount": null,
+    "budget_amount": 570000,
+    "unit_id": "5.1.2",
+    "unit_name": "臺中高等行政法院",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=5.1.2",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=5.1.2&job_number=TCB115-007",
+    "unit_url": "/index/unit/5.1.2",
+    "url": "/index/case/5.1.2/TCB115-007/20261215/ttd-71426610",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY2MTA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426702",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "新北市林口區瑞平國小116年度學生交通車租賃服務案（甲類客車）",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "RPES115007",
+    "dept_name": "新北市林口區瑞平國民小學",
+    "award_amount": null,
+    "budget_amount": 1226250,
+    "unit_id": "3.82.8.6",
+    "unit_name": "新北市林口區瑞平國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.8.6",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.8.6&job_number=RPES115007",
+    "unit_url": "/index/unit/3.82.8.6",
+    "url": "/index/case/3.82.8.6/RPES115007/20261215/ttd-71426702",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3MDI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426789",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度游泳池救生員勞務採購",
+      "category": "勞務類96-娛樂,文化,體育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "NH11528",
+    "dept_name": "臺北市立南湖高級中學",
+    "award_amount": null,
+    "budget_amount": 901764,
+    "unit_id": "3.79.5.73",
+    "unit_name": "臺北市立南湖高級中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.5.73",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.5.73&job_number=NH11528",
+    "unit_url": "/index/unit/3.79.5.73",
+    "url": "/index/case/3.79.5.73/NH11528/20261215/ttd-71426789",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3ODk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426455",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "「臺灣的氣候調適韌性—高溫×健康」特展",
+      "category": "勞務類96-娛樂,文化,體育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "116007",
+    "dept_name": "展示組",
+    "award_amount": null,
+    "budget_amount": 1250000,
+    "unit_id": "3.10.70",
+    "unit_name": "國立科學工藝博物館",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.10.70",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.10.70&job_number=116007",
+    "unit_url": "/index/unit/3.10.70",
+    "url": "/index/case/3.10.70/116007/20261215/ttd-71426455",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY0NTU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426576",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年庶務業務勞務採購",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "116002",
+    "dept_name": "健康促進組",
+    "award_amount": null,
+    "budget_amount": 545136,
+    "unit_id": "3.79.14.65",
+    "unit_name": "臺北市北投區健康服務中心",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.14.65",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.14.65&job_number=116002",
+    "unit_url": "/index/unit/3.79.14.65",
+    "url": "/index/case/3.79.14.65/116002/20261215/ttd-71426576",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY1NzY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426728",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "新北市林口區瑞平國小116年度學生交通車租賃服務案（乙類客車）",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "RPES115008",
+    "dept_name": "新北市林口區瑞平國民小學",
+    "award_amount": null,
+    "budget_amount": 1365500,
+    "unit_id": "3.82.8.6",
+    "unit_name": "新北市林口區瑞平國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.8.6",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.8.6&job_number=RPES115008",
+    "unit_url": "/index/unit/3.82.8.6",
+    "url": "/index/case/3.82.8.6/RPES115008/20261215/ttd-71426728",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3Mjg"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426735",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115年度南投縣僑建國民小學運動操場及周邊設施整工程委託規劃設計監造技術服務",
+      "category": "勞務類8672-工程服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115-03-51-004-B",
+    "dept_name": "南投縣南投市僑建國民小學",
+    "award_amount": null,
+    "budget_amount": 231596,
+    "unit_id": "3.76.48.97.11",
+    "unit_name": "南投縣南投市僑建國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.48.97.11",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.48.97.11&job_number=115-03-51-004-B",
+    "unit_url": "/index/unit/3.76.48.97.11",
+    "url": "/index/case/3.76.48.97.11/115-03-51-004-B/20261215/ttd-71426735",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3MzU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426655",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年服務台暨庫房管理勞務採購案",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "NG116003",
+    "dept_name": "臺北市南港區健康服務中心",
+    "award_amount": null,
+    "budget_amount": 606000,
+    "unit_id": "3.79.14.63",
+    "unit_name": "臺北市南港區健康服務中心",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.14.63",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.14.63&job_number=NG116003",
+    "unit_url": "/index/unit/3.79.14.63",
+    "url": "/index/case/3.79.14.63/NG116003/20261215/ttd-71426655",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY2NTU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426649",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度庶務性工作勞務委外",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151215",
+    "dept_name": "新北市板橋區埔墘國民小學",
+    "award_amount": null,
+    "budget_amount": 1164000,
+    "unit_id": "3.82.7.2",
+    "unit_name": "新北市板橋區埔墘國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.7.2",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.7.2&job_number=1151215",
+    "unit_url": "/index/unit/3.82.7.2",
+    "url": "/index/case/3.82.7.2/1151215/20261215/ttd-71426649",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY2NDk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426642",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "「116年度巨蛋體育館暨縣立體育館高低壓電器設備保養維護」勞務採購案",
+      "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "miaolisport20261214-ele",
+    "dept_name": "苗栗縣立體育場",
+    "award_amount": null,
+    "budget_amount": 416000,
+    "unit_id": "3.76.45.24",
+    "unit_name": "苗栗縣立體育場",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.24",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.24&job_number=miaolisport20261214-ele",
+    "unit_url": "/index/unit/3.76.45.24",
+    "url": "/index/case/3.76.45.24/miaolisport20261214-ele/20261215/ttd-71426642",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY2NDI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426713",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "法務部矯正署綠島監獄116年度科技安全網遠端監控平台建置委託規劃設計及監造技術服務採購案",
+      "category": "勞務類866-與管理顧問有關之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11504",
+    "dept_name": "法務部矯正署綠島監獄",
+    "award_amount": null,
+    "budget_amount": 1300000,
+    "unit_id": "3.11.94.23",
+    "unit_name": "法務部矯正署綠島監獄",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.11.94.23",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.11.94.23&job_number=11504",
+    "unit_url": "/index/unit/3.11.94.23",
+    "url": "/index/case/3.11.94.23/11504/20261215/ttd-71426713",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3MTM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426796",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "『乳房X光攝影巡迴車駕駛』採購案",
+      "category": "勞務類931-人類衛生服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "TNHP1158072",
+    "dept_name": "總務室",
+    "award_amount": null,
+    "budget_amount": 687200,
+    "unit_id": "A.21.100.42",
+    "unit_name": "衛生福利部臺南醫院",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.21.100.42",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.21.100.42&job_number=TNHP1158072",
+    "unit_url": "/index/unit/A.21.100.42",
+    "url": "/index/case/A.21.100.42/TNHP1158072/20261215/ttd-71426796",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3OTY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426701",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年赴日本圖書館考察訪問委託專業服務",
+      "category": "勞務類96-娛樂,文化,體育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11501047",
+    "dept_name": "圖資管理組",
+    "award_amount": null,
+    "budget_amount": 383052,
+    "unit_id": "3.80.4.3",
+    "unit_name": "桃園市立圖書館",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.80.4.3",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.80.4.3&job_number=11501047",
+    "unit_url": "/index/unit/3.80.4.3",
+    "url": "/index/case/3.80.4.3/11501047/20261215/ttd-71426701",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3MDE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426450",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度庶務性工作委外人員採購",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "maes1151209",
+    "dept_name": "新北市新莊區民安國民小學",
+    "award_amount": null,
+    "budget_amount": 1483200,
+    "unit_id": "3.82.7.91",
+    "unit_name": "新北市新莊區民安國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.7.91",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.7.91&job_number=maes1151209",
+    "unit_url": "/index/unit/3.82.7.91",
+    "url": "/index/case/3.82.7.91/maes1151209/20261215/ttd-71426450",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY0NTA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426434",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115學年度赴韓國國際交流勞務採購案",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "TGP115-019",
+    "dept_name": "高雄市鳳山區曹公國民小學",
+    "award_amount": null,
+    "budget_amount": 1080000,
+    "unit_id": "3.97.7.92",
+    "unit_name": "高雄市鳳山區曹公國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.7.92",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.7.92&job_number=TGP115-019",
+    "unit_url": "/index/unit/3.97.7.92",
+    "url": "/index/case/3.97.7.92/TGP115-019/20261215/ttd-71426434",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY0MzQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426531",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度事務性工作委外服務",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151203",
+    "dept_name": "高雄市小港區青山國民小學",
+    "award_amount": null,
+    "budget_amount": 543780,
+    "unit_id": "3.97.7.57",
+    "unit_name": "高雄市小港區青山國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.7.57",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.7.57&job_number=1151203",
+    "unit_url": "/index/unit/3.97.7.57",
+    "url": "/index/case/3.97.7.57/1151203/20261215/ttd-71426531",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY1MzE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426414",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度辦公室清潔勞務委外採購案(YL1151201)",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "YL1151201",
+    "dept_name": "臺灣雲林地方檢察署",
+    "award_amount": null,
+    "budget_amount": 533625,
+    "unit_id": "A.11.10.15",
+    "unit_name": "臺灣雲林地方檢察署",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.11.10.15",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.11.10.15&job_number=YL1151201",
+    "unit_url": "/index/unit/A.11.10.15",
+    "url": "/index/case/A.11.10.15/YL1151201/20261215/ttd-71426414",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY0MTQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426716",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度南化區轄內公墓用地環境維護整理工作(開口契約)",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115C013",
+    "dept_name": "民政及人文課",
+    "award_amount": null,
+    "budget_amount": null,
+    "unit_id": "3.95.81",
+    "unit_name": "臺南市南化區公所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.95.81",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.95.81&job_number=115C013",
+    "unit_url": "/index/unit/3.95.81",
+    "url": "/index/case/3.95.81/115C013/20261215/ttd-71426716",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3MTY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426632",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年桃園幼獅產業園區車行空間改善工程委託設計監造技術服務",
+      "category": "勞務類8672-工程服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115116006",
+    "dept_name": "經濟部桃園幼獅產業園區服務中心",
+    "award_amount": null,
+    "budget_amount": 342000,
+    "unit_id": "A.13.8.1",
+    "unit_name": "經濟部產業園區管理局臺北分局",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.13.8.1",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.13.8.1&job_number=115116006",
+    "unit_url": "/index/unit/A.13.8.1",
+    "url": "/index/case/A.13.8.1/115116006/20261215/ttd-71426632",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY2MzI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426529",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度獅潭鄉監視器設備維修勞務採購案(開口契約)",
+      "category": "勞務類885-附帶於金屬產品、機械及設備製造業之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151204",
+    "dept_name": "苗栗縣獅潭鄉公所",
+    "award_amount": null,
+    "budget_amount": 200000,
+    "unit_id": "3.76.45.67",
+    "unit_name": "苗栗縣獅潭鄉公所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.67",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.67&job_number=1151204",
+    "unit_url": "/index/unit/3.76.45.67",
+    "url": "/index/case/3.76.45.67/1151204/20261215/ttd-71426529",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY1Mjk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426798",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "本局委託辦理116年高級救護技術員繼續教育訓練",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "116-05",
+    "dept_name": "高雄市政府消防局",
+    "award_amount": null,
+    "budget_amount": 1097785,
+    "unit_id": "3.97.32",
+    "unit_name": "高雄市政府消防局",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.32",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.32&job_number=116-05",
+    "unit_url": "/index/unit/3.97.32",
+    "url": "/index/case/3.97.32/116-05/20261215/ttd-71426798",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3OTg"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426739",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "臺灣南島文化航海組織與個人訪談影像蒐集計畫藝文勞務採購案",
+      "category": "勞務類96-娛樂,文化,體育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "N115034",
+    "dept_name": "研究典藏組",
+    "award_amount": null,
+    "budget_amount": 800000,
+    "unit_id": "A.25.10",
+    "unit_name": "國立臺灣史前文化博物館",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.25.10",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.25.10&job_number=N115034",
+    "unit_url": "/index/unit/A.25.10",
+    "url": "/index/case/A.25.10/N115034/20261215/ttd-71426739",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY3Mzk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426805",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度事務性工作勞務委外採購",
+      "category": "勞務類872-人力派遣服務(勞動派遣服務)",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "SLU1150026",
+    "dept_name": "高雄市茄萣區砂崙國民小學",
+    "award_amount": null,
+    "budget_amount": 513375,
+    "unit_id": "3.97.8.53",
+    "unit_name": "高雄市茄萣區砂崙國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.8.53",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.8.53&job_number=SLU1150026",
+    "unit_url": "/index/unit/3.97.8.53",
+    "url": "/index/case/3.97.8.53/SLU1150026/20261215/ttd-71426805",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY4MDU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426250",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度本處各工作站辦公廳舍保全及監視系統勞務採購",
+      "category": "勞務類873-調查及保安服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "HL1151116",
+    "dept_name": "農業部農田水利署花蓮管理處",
+    "award_amount": null,
+    "budget_amount": 566400,
+    "unit_id": "A.19.6",
+    "unit_name": "農業部農田水利署",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.19.6",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.19.6&job_number=HL1151116",
+    "unit_url": "/index/unit/A.19.6",
+    "url": "/index/case/A.19.6/HL1151116/20261215/ttd-71426250",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYyNTA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426266",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度學生通學專車租賃服務",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151215",
+    "dept_name": "花蓮縣立吉安國民中學",
+    "award_amount": null,
+    "budget_amount": 829080,
+    "unit_id": "3.76.55.96.14",
+    "unit_name": "花蓮縣立吉安國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.55.96.14",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.55.96.14&job_number=1151215",
+    "unit_url": "/index/unit/3.76.55.96.14",
+    "url": "/index/case/3.76.55.96.14/1151215/20261215/ttd-71426266",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYyNjY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426400",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度事務性工作勞務委外採購案",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11515",
+    "dept_name": "高雄市三民區民族國民小學",
+    "award_amount": null,
+    "budget_amount": 562284,
+    "unit_id": "3.97.7.65",
+    "unit_name": "高雄市三民區民族國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.7.65",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.7.65&job_number=11515",
+    "unit_url": "/index/unit/3.97.7.65",
+    "url": "/index/case/3.97.7.65/11515/20261215/ttd-71426400",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY0MDA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426493",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度檔案管理勞務採購案",
+      "category": "勞務類843-資料處理服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "NG116002",
+    "dept_name": "臺北市南港區健康服務中心",
+    "award_amount": null,
+    "budget_amount": 606000,
+    "unit_id": "3.79.14.63",
+    "unit_name": "臺北市南港區健康服務中心",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.14.63",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.14.63&job_number=NG116002",
+    "unit_url": "/index/unit/3.79.14.63",
+    "url": "/index/case/3.79.14.63/NG116002/20261215/ttd-71426493",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY0OTM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426334",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "法務部廉政署廉政研習中心116年低壓設備暨供水系統維護勞務採購案",
+      "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "AAC1153030",
+    "dept_name": "秘書室",
+    "award_amount": null,
+    "budget_amount": null,
+    "unit_id": "3.11.95",
+    "unit_name": "法務部廉政署",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.11.95",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.11.95&job_number=AAC1153030",
+    "unit_url": "/index/unit/3.11.95",
+    "url": "/index/case/3.11.95/AAC1153030/20261215/ttd-71426334",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYzMzQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426453",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "新北市坪林區116年生態園區景觀植栽養護-開口合約",
+      "category": "勞務類881-附帶於農、牧、林之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115121401",
+    "dept_name": "新北市坪林區公所",
+    "award_amount": null,
+    "budget_amount": 601498,
+    "unit_id": "3.82.66",
+    "unit_name": "新北市坪林區公所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.66",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.66&job_number=115121401",
+    "unit_url": "/index/unit/3.82.66",
+    "url": "/index/case/3.82.66/115121401/20261215/ttd-71426453",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY0NTM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426604",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年五校區公共意外責任險",
+      "category": "勞務類812-保險(包括再保險)及退休基金服務，不包括強制性社會安全服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "GA0311500074-F52",
+    "dept_name": "國立高雄科技大學",
+    "award_amount": null,
+    "budget_amount": 200000,
+    "unit_id": "A.9.6L",
+    "unit_name": "國立高雄科技大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.9.6L",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.9.6L&job_number=GA0311500074-F52",
+    "unit_url": "/index/unit/A.9.6L",
+    "url": "/index/case/A.9.6L/GA0311500074-F52/20261215/ttd-71426604",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjY2MDQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71420819",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度-校園事務性工作委外勞務採購",
+      "category": "勞務類872-人力派遣服務(勞動派遣服務)",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11509",
+    "dept_name": "高雄市立壽山國民中學",
+    "award_amount": null,
+    "budget_amount": 513375,
+    "unit_id": "3.97.5.63",
+    "unit_name": "高雄市立壽山國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.5.63",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.5.63&job_number=11509",
+    "unit_url": "/index/unit/3.97.5.63",
+    "url": "/index/case/3.97.5.63/11509/20261215/ttd-71420819",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjA4MTk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426030",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度校園事務性工作委外服務",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "JG1151210",
+    "dept_name": "高雄市前金區建國國民小學",
+    "award_amount": null,
+    "budget_amount": 513375,
+    "unit_id": "3.97.7.25",
+    "unit_name": "高雄市前金區建國國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.7.25",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.7.25&job_number=JG1151210",
+    "unit_url": "/index/unit/3.97.7.25",
+    "url": "/index/case/3.97.7.25/JG1151210/20261215/ttd-71426030",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYwMzA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425816",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度科技監控輔助人力勞務採購案",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1150026",
+    "dept_name": "臺灣桃園地方檢察署總務科",
+    "award_amount": null,
+    "budget_amount": 600000,
+    "unit_id": "A.11.10.9",
+    "unit_name": "臺灣桃園地方檢察署",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.11.10.9",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.11.10.9&job_number=1150026",
+    "unit_url": "/index/unit/A.11.10.9",
+    "url": "/index/case/A.11.10.9/1150026/20261215/ttd-71425816",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU4MTY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425660",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度電腦機房不斷電及周邊系統等設備維護案",
+      "category": "勞務類845-辦公室機器及設備(包括電腦)之維修服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151208181",
+    "dept_name": "總務處事務組",
+    "award_amount": null,
+    "budget_amount": 692000,
+    "unit_id": "3.10.3",
+    "unit_name": "國立屏東科技大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.10.3",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.10.3&job_number=1151208181",
+    "unit_url": "/index/unit/3.10.3",
+    "url": "/index/case/3.10.3/1151208181/20261215/ttd-71425660",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU2NjA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425982",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115學年度一到五年級戶外教育勞務採購",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "RSES-115121",
+    "dept_name": "桃園市大溪區仁善國民小學",
+    "award_amount": null,
+    "budget_amount": null,
+    "unit_id": "3.80.8.5",
+    "unit_name": "桃園市大溪區仁善國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.80.8.5",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.80.8.5&job_number=RSES-115121",
+    "unit_url": "/index/unit/3.80.8.5",
+    "url": "/index/case/3.80.8.5/RSES-115121/20261215/ttd-71425982",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU5ODI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425732",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度事務工友委外",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11602",
+    "dept_name": "秘書室",
+    "award_amount": null,
+    "budget_amount": 1075200,
+    "unit_id": "3.79.64",
+    "unit_name": "臺北市政府客家事務委員會",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.64",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.64&job_number=11602",
+    "unit_url": "/index/unit/3.79.64",
+    "url": "/index/case/3.79.64/11602/20261215/ttd-71425732",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU3MzI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425922",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度苗栗縣大湖鄉鯉魚潭水庫水資源保護區環境清潔及巡查案",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115B047",
+    "dept_name": "社會福利課",
+    "award_amount": null,
+    "budget_amount": 720000,
+    "unit_id": "3.76.45.58",
+    "unit_name": "苗栗縣大湖鄉公所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.58",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.58&job_number=115B047",
+    "unit_url": "/index/unit/3.76.45.58",
+    "url": "/index/case/3.76.45.58/115B047/20261215/ttd-71425922",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU5MjI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425995",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度臺北市災害應變中心無線電系統設備維護採購案",
+      "category": "勞務類754-電信相關服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "652111609",
+    "dept_name": "綜合企劃科",
+    "award_amount": null,
+    "budget_amount": 884200,
+    "unit_id": "3.79.57",
+    "unit_name": "臺北市政府消防局",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.57",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.57&job_number=652111609",
+    "unit_url": "/index/unit/3.79.57",
+    "url": "/index/case/3.79.57/652111609/20261215/ttd-71425995",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU5OTU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71423280",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度校園事務性工作勞務人力委外服務",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151215",
+    "dept_name": "高雄市大寮區忠義國民小學",
+    "award_amount": null,
+    "budget_amount": 550000,
+    "unit_id": "3.97.8.6",
+    "unit_name": "高雄市大寮區忠義國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.8.6",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.8.6&job_number=1151215",
+    "unit_url": "/index/unit/3.97.8.6",
+    "url": "/index/case/3.97.8.6/1151215/20261215/ttd-71423280",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjMyODA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425419",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "蓬萊村8鄰二坪簡易自來水管線改善(開口契約)",
+      "category": "勞務類522-土木工程施工服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115-071",
+    "dept_name": "原民課",
+    "award_amount": null,
+    "budget_amount": 610055,
+    "unit_id": "3.76.45.61",
+    "unit_name": "苗栗縣南庄鄉公所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.61",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.61&job_number=115-071",
+    "unit_url": "/index/unit/3.76.45.61",
+    "url": "/index/case/3.76.45.61/115-071/20261215/ttd-71425419",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU0MTk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425793",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "慈輝分校115學年度校園圍牆修繕及增建委託技術服務勞務採購案",
+      "category": "勞務類8671-建築服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151203",
+    "dept_name": "苗栗縣立建國國民中學",
+    "award_amount": null,
+    "budget_amount": 1251767,
+    "unit_id": "3.76.45.96.32",
+    "unit_name": "苗栗縣立建國國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.96.32",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.96.32&job_number=1151203",
+    "unit_url": "/index/unit/3.76.45.96.32",
+    "url": "/index/case/3.76.45.96.32/1151203/20261215/ttd-71425793",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU3OTM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425804",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度全校網路設備及線材定期維護",
+      "category": "勞務類849-其他電腦服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "THL1151214",
+    "dept_name": "國立彰化師範大學",
+    "award_amount": null,
+    "budget_amount": 1070000,
+    "unit_id": "3.9.33",
+    "unit_name": "國立彰化師範大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.9.33",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.9.33&job_number=THL1151214",
+    "unit_url": "/index/unit/3.9.33",
+    "url": "/index/case/3.9.33/THL1151214/20261215/ttd-71425804",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU4MDQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71423353",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度游泳池救生員人力委外勞務採購",
+      "category": "勞務類872-人力派遣服務(勞動派遣服務)",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11517",
+    "dept_name": "總務處",
+    "award_amount": null,
+    "budget_amount": 1246920,
+    "unit_id": "3.79.6.72",
+    "unit_name": "臺北市立東湖國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.6.72",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.6.72&job_number=11517",
+    "unit_url": "/index/unit/3.79.6.72",
+    "url": "/index/case/3.79.6.72/11517/20261215/ttd-71423353",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjMzNTM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71422883",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "臺中市立后里國民中學116年度校園綠美化採購案",
+      "category": "勞務類881-附帶於農、牧、林之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11601",
+    "dept_name": "臺中市立后里國民中學",
+    "award_amount": null,
+    "budget_amount": 350000,
+    "unit_id": "3.87.5.75",
+    "unit_name": "臺中市立后里國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.87.5.75",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.87.5.75&job_number=11601",
+    "unit_url": "/index/unit/3.87.5.75",
+    "url": "/index/case/3.87.5.75/11601/20261215/ttd-71422883",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjI4ODM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71422887",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "屏東縣長治鄉衛生所醫師懸缺委辦案",
+      "category": "勞務類933-社會服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "116-01",
+    "dept_name": "屏東縣長治鄉衛生所",
+    "award_amount": null,
+    "budget_amount": 1390500,
+    "unit_id": "3.76.53.3.46",
+    "unit_name": "屏東縣長治鄉衛生所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.53.3.46",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.53.3.46&job_number=116-01",
+    "unit_url": "/index/unit/3.76.53.3.46",
+    "url": "/index/case/3.76.53.3.46/116-01/20261215/ttd-71422887",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjI4ODc"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71420901",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115學年度三、五年級學生校外教學",
+      "category": "勞務類96-娛樂,文化,體育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151215",
+    "dept_name": "新北市土城區土城國民小學",
+    "award_amount": null,
+    "budget_amount": 764000,
+    "unit_id": "3.82.8.58",
+    "unit_name": "新北市土城區土城國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.8.58",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.8.58&job_number=1151215",
+    "unit_url": "/index/unit/3.82.8.58",
+    "url": "/index/case/3.82.8.58/1151215/20261215/ttd-71420901",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjA5MDE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71423147",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "瑪陵國小116年學校外包庶務人力委外勞務採購",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115ML005",
+    "dept_name": "基隆市七堵區瑪陵國民小學",
+    "award_amount": null,
+    "budget_amount": 492000,
+    "unit_id": "3.76.57.97.28",
+    "unit_name": "基隆市七堵區瑪陵國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.57.97.28",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.57.97.28&job_number=115ML005",
+    "unit_url": "/index/unit/3.76.57.97.28",
+    "url": "/index/case/3.76.57.97.28/115ML005/20261215/ttd-71423147",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjMxNDc"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425477",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度校外教學暨游泳遊覽車接送勞務採購案",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11511",
+    "dept_name": "總務處",
+    "award_amount": null,
+    "budget_amount": 773300,
+    "unit_id": "3.79.8.22",
+    "unit_name": "臺北市南港區東新國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.8.22",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.8.22&job_number=11511",
+    "unit_url": "/index/unit/3.79.8.22",
+    "url": "/index/case/3.79.8.22/11511/20261215/ttd-71425477",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU0Nzc"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426096",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度辦公廳室委外清潔",
+      "category": "勞務類874-建築物清潔服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "116-01",
+    "dept_name": "臺中市東勢地政事務所",
+    "award_amount": null,
+    "budget_amount": 360000,
+    "unit_id": "3.87.16.25",
+    "unit_name": "臺中市東勢地政事務所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.87.16.25",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.87.16.25&job_number=116-01",
+    "unit_url": "/index/unit/3.87.16.25",
+    "url": "/index/case/3.87.16.25/116-01/20261215/ttd-71426096",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYwOTY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425903",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115學年度1-5年級校外教學活動",
+      "category": "勞務類74-支援及輔助運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "PT1151210",
+    "dept_name": "苗栗縣頭份市蟠桃國民小學",
+    "award_amount": null,
+    "budget_amount": 682870,
+    "unit_id": "3.76.45.98.45",
+    "unit_name": "苗栗縣頭份市蟠桃國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.98.45",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.98.45&job_number=PT1151210",
+    "unit_url": "/index/unit/3.76.45.98.45",
+    "url": "/index/case/3.76.45.98.45/PT1151210/20261215/ttd-71425903",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU5MDM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71423497",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "理貨運送暨業務助理勞務承攬",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11585",
+    "dept_name": "法務部矯正署雲林第二監獄總務科",
+    "award_amount": null,
+    "budget_amount": 676000,
+    "unit_id": "3.11.94.9",
+    "unit_name": "法務部矯正署雲林第二監獄",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.11.94.9",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.11.94.9&job_number=11585",
+    "unit_url": "/index/unit/3.11.94.9",
+    "url": "/index/case/3.11.94.9/11585/20261215/ttd-71423497",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjM0OTc"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425494",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "嘉義縣116年度鄉鎮市財稅工作會報活動",
+      "category": "勞務類96-娛樂,文化,體育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115070",
+    "dept_name": "嘉義縣東石鄉公所",
+    "award_amount": null,
+    "budget_amount": 720000,
+    "unit_id": "3.76.50.59",
+    "unit_name": "嘉義縣東石鄉公所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.50.59",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.50.59&job_number=115070",
+    "unit_url": "/index/unit/3.76.50.59",
+    "url": "/index/case/3.76.50.59/115070/20261215/ttd-71425494",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU0OTQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426182",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度家庭教育中心志工學習觀摩活動",
+      "category": "勞務類74-支援及輔助運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151202",
+    "dept_name": "桃園市八德區大勇國民小學",
+    "award_amount": null,
+    "budget_amount": 588770,
+    "unit_id": "3.80.7.67",
+    "unit_name": "桃園市八德區大勇國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.80.7.67",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.80.7.67&job_number=1151202",
+    "unit_url": "/index/unit/3.80.7.67",
+    "url": "/index/case/3.80.7.67/1151202/20261215/ttd-71426182",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxODI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425740",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年網路資安設備維護案",
+      "category": "勞務類845-辦公室機器及設備(包括電腦)之維修服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "CHCAB116-016",
+    "dept_name": "行政科",
+    "award_amount": null,
+    "budget_amount": 1206000,
+    "unit_id": "3.76.47.24",
+    "unit_name": "彰化縣文化局",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.47.24",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.47.24&job_number=CHCAB116-016",
+    "unit_url": "/index/unit/3.76.47.24",
+    "url": "/index/case/3.76.47.24/CHCAB116-016/20261215/ttd-71425740",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU3NDA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425981",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "花蓮縣警察局116年度新城分局及所屬廳舍整修工程委託規劃設計監造",
+      "category": "勞務類521-建築施工服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "HLPB-11511",
+    "dept_name": "花蓮縣警察局",
+    "award_amount": null,
+    "budget_amount": 472139,
+    "unit_id": "3.76.55.2",
+    "unit_name": "花蓮縣警察局",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.55.2",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.55.2&job_number=HLPB-11511",
+    "unit_url": "/index/unit/3.76.55.2",
+    "url": "/index/case/3.76.55.2/HLPB-11511/20261215/ttd-71425981",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU5ODE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426098",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115學年度六年級戶外教育勞務採購",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "RSES-115122",
+    "dept_name": "桃園市大溪區仁善國民小學",
+    "award_amount": null,
+    "budget_amount": 771650,
+    "unit_id": "3.80.8.5",
+    "unit_name": "桃園市大溪區仁善國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.80.8.5",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.80.8.5&job_number=RSES-115122",
+    "unit_url": "/index/unit/3.80.8.5",
+    "url": "/index/case/3.80.8.5/RSES-115122/20261215/ttd-71426098",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYwOTg"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426184",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年交通車隨車人員壹名勞務委外採購案",
+      "category": "勞務類74-支援及輔助運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151215",
+    "dept_name": "高雄市旗山區溪洲國民小學",
+    "award_amount": null,
+    "budget_amount": 205434,
+    "unit_id": "3.97.8.62",
+    "unit_name": "高雄市旗山區溪洲國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.8.62",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.8.62&job_number=1151215",
+    "unit_url": "/index/unit/3.97.8.62",
+    "url": "/index/case/3.97.8.62/1151215/20261215/ttd-71426184",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxODQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426010",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度校園安全機械保全專業服務",
+      "category": "勞務類873-調查及保安服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115-03-11",
+    "dept_name": "總務處",
+    "award_amount": null,
+    "budget_amount": 403200,
+    "unit_id": "3.79.7.83",
+    "unit_name": "臺北市士林區社子國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.7.83",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.7.83&job_number=115-03-11",
+    "unit_url": "/index/unit/3.79.7.83",
+    "url": "/index/case/3.79.7.83/115-03-11/20261215/ttd-71426010",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYwMTA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425765",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度多功能活動中心運動場館勞務承攬",
+      "category": "勞務類96-娛樂,文化,體育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115082",
+    "dept_name": "事務組",
+    "award_amount": null,
+    "budget_amount": 281600,
+    "unit_id": "3.92.31",
+    "unit_name": "國立臺灣藝術大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.92.31",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.92.31&job_number=115082",
+    "unit_url": "/index/unit/3.92.31",
+    "url": "/index/case/3.92.31/115082/20261215/ttd-71425765",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU3NjU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426079",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度總務處工友勞務外包",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115-03-09",
+    "dept_name": "總務處",
+    "award_amount": null,
+    "budget_amount": 552000,
+    "unit_id": "3.79.7.83",
+    "unit_name": "臺北市士林區社子國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.7.83",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.7.83&job_number=115-03-09",
+    "unit_url": "/index/unit/3.79.7.83",
+    "url": "/index/case/3.79.7.83/115-03-09/20261215/ttd-71426079",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYwNzk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426108",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115學年度韓國教育旅行勞務採購案",
+      "category": "勞務類74-支援及輔助運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11503013",
+    "dept_name": "國立金門高級農工職業學校",
+    "award_amount": null,
+    "budget_amount": 1366400,
+    "unit_id": "3.9.94",
+    "unit_name": "國立金門高級農工職業學校",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.9.94",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.9.94&job_number=11503013",
+    "unit_url": "/index/unit/3.9.94",
+    "url": "/index/case/3.9.94/11503013/20261215/ttd-71426108",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxMDg"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426122",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "工友業務委外勞務採購案",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "KSSP116008",
+    "dept_name": "法務部矯正署高雄第二監獄",
+    "award_amount": null,
+    "budget_amount": 1157839,
+    "unit_id": "3.11.94.14",
+    "unit_name": "法務部矯正署高雄第二監獄",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.11.94.14",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.11.94.14&job_number=KSSP116008",
+    "unit_url": "/index/unit/3.11.94.14",
+    "url": "/index/case/3.11.94.14/KSSP116008/20261215/ttd-71426122",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxMjI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426192",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度高雄市桃源區桃源國小學生上放學租賃交通車接送服務採購案",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "TYP1151214",
+    "dept_name": "高雄市桃源區桃源國民小學",
+    "award_amount": null,
+    "budget_amount": 950000,
+    "unit_id": "3.97.9.36",
+    "unit_name": "高雄市桃源區桃源國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.9.36",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.9.36&job_number=TYP1151214",
+    "unit_url": "/index/unit/3.97.9.36",
+    "url": "/index/case/3.97.9.36/TYP1151214/20261215/ttd-71426192",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxOTI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426125",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "委託辦理幼童車代駕服務案",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "PL-11501008",
+    "dept_name": "連江縣立介壽國民中小學",
+    "award_amount": null,
+    "budget_amount": null,
+    "unit_id": "3.71.4.71",
+    "unit_name": "連江縣立介壽國民中小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.71.4.71",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.71.4.71&job_number=PL-11501008",
+    "unit_url": "/index/unit/3.71.4.71",
+    "url": "/index/case/3.71.4.71/PL-11501008/20261215/ttd-71426125",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxMjU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425944",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度八仙山遊樂區污水處理廠操作維護作業",
+      "category": "勞務類94-污水及垃圾處理、公共衛生及其他環保服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11671A014-01",
+    "dept_name": "森林育樂科",
+    "award_amount": null,
+    "budget_amount": 853180,
+    "unit_id": "A.19.4.2",
+    "unit_name": "農業部林業及自然保育署臺中分署",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.19.4.2",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.19.4.2&job_number=11671A014-01",
+    "unit_url": "/index/unit/A.19.4.2",
+    "url": "/index/case/A.19.4.2/11671A014-01/20261215/ttd-71425944",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU5NDQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425711",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "臺南市東區大同國小116年度午餐運送勞務採購",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "DT1151215",
+    "dept_name": "臺南市東區大同國民小學",
+    "award_amount": null,
+    "budget_amount": 280000,
+    "unit_id": "3.95.7.2",
+    "unit_name": "臺南市東區大同國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.95.7.2",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.95.7.2&job_number=DT1151215",
+    "unit_url": "/index/unit/3.95.7.2",
+    "url": "/index/case/3.95.7.2/DT1151215/20261215/ttd-71425711",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU3MTE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425947",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "整修相關工程委託規劃設計及監造服務案",
+      "category": "勞務類8672-工程服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151205",
+    "dept_name": "國立新竹女子高級中學",
+    "award_amount": null,
+    "budget_amount": 565479,
+    "unit_id": "3.92.1.64",
+    "unit_name": "國立新竹女子高級中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.92.1.64",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.92.1.64&job_number=1151205",
+    "unit_url": "/index/unit/3.92.1.64",
+    "url": "/index/case/3.92.1.64/1151205/20261215/ttd-71425947",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU5NDc"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426174",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年民族樓東側廁所整修工程委託技術服務",
+      "category": "勞務類8671-建築服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115-03-12",
+    "dept_name": "總務處",
+    "award_amount": null,
+    "budget_amount": 271633,
+    "unit_id": "3.79.7.83",
+    "unit_name": "臺北市士林區社子國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.7.83",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.7.83&job_number=115-03-12",
+    "unit_url": "/index/unit/3.79.7.83",
+    "url": "/index/case/3.79.7.83/115-03-12/20261215/ttd-71426174",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxNzQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426206",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "述美國小畢業生國內教學活動勞務採購案（單價決標）",
+      "category": "勞務類641-旅館及其他住宿服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "N115321230207",
+    "dept_name": "金門縣採購招標所",
+    "award_amount": null,
+    "budget_amount": 360000,
+    "unit_id": "3.71.2.63",
+    "unit_name": "金門縣採購招標所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.71.2.63",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.71.2.63&job_number=N115321230207",
+    "unit_url": "/index/unit/3.71.2.63",
+    "url": "/index/case/3.71.2.63/N115321230207/20261215/ttd-71426206",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYyMDY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426051",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度游泳池救生員人力委外勞務採購案",
+      "category": "勞務類96-娛樂,文化,體育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115028",
+    "dept_name": "臺北市信義區吳興國民小學總務處",
+    "award_amount": null,
+    "budget_amount": 623460,
+    "unit_id": "3.79.8.45",
+    "unit_name": "臺北市信義區吳興國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.8.45",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.8.45&job_number=115028",
+    "unit_url": "/index/unit/3.79.8.45",
+    "url": "/index/case/3.79.8.45/115028/20261215/ttd-71426051",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYwNTE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425457",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "高雄市九曲國小116年度學校交通車勞務採購案",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151222",
+    "dept_name": "高雄市大樹區九曲國民小學",
+    "award_amount": null,
+    "budget_amount": 600000,
+    "unit_id": "3.97.8.8",
+    "unit_name": "高雄市大樹區九曲國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.8.8",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.8.8&job_number=1151222",
+    "unit_url": "/index/unit/3.97.8.8",
+    "url": "/index/case/3.97.8.8/1151222/20261215/ttd-71425457",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU0NTc"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426379",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年「臺北分館常設展」委託服務採購案",
+      "category": "勞務類96-娛樂,文化,體育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115-2-068",
+    "dept_name": "臺北當代工藝設計分館",
+    "award_amount": null,
+    "budget_amount": 1200000,
+    "unit_id": "A.25.8",
+    "unit_name": "國立臺灣工藝研究發展中心",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.25.8",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.25.8&job_number=115-2-068",
+    "unit_url": "/index/unit/A.25.8",
+    "url": "/index/case/A.25.8/115-2-068/20261215/ttd-71426379",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYzNzk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71418725",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度電梯一般保養維護案",
+      "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11606001",
+    "dept_name": "國立金門高級農工職業學校",
+    "award_amount": null,
+    "budget_amount": 226800,
+    "unit_id": "3.9.94",
+    "unit_name": "國立金門高級農工職業學校",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.9.94",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.9.94&job_number=11606001",
+    "unit_url": "/index/unit/3.9.94",
+    "url": "/index/case/3.9.94/11606001/20261215/ttd-71418725",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTg3MjU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426161",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年苗栗縣青年創業指揮部營運管理人員勞務採購案",
+      "category": "勞務類872-人力派遣服務(勞動派遣服務)",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115187f",
+    "dept_name": "勞工及青年發展處 青年發展科",
+    "award_amount": null,
+    "budget_amount": 1487382,
+    "unit_id": "3.76.45",
+    "unit_name": "苗栗縣政府",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45&job_number=115187f",
+    "unit_url": "/index/unit/3.76.45",
+    "url": "/index/case/3.76.45/115187f/20261215/ttd-71426161",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxNjE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425707",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年特約醫護人員臨場健康服務案",
+      "category": "勞務類931-人類衛生服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "116C013",
+    "dept_name": "基隆市公共汽車管理處",
+    "award_amount": null,
+    "budget_amount": 400000,
+    "unit_id": "3.76.57.41",
+    "unit_name": "基隆市公共汽車管理處",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.57.41",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.57.41&job_number=116C013",
+    "unit_url": "/index/unit/3.76.57.41",
+    "url": "/index/case/3.76.57.41/116C013/20261215/ttd-71425707",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU3MDc"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426145",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年檔案管理作業勞務採購",
+      "category": "勞務類843-資料處理服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115021",
+    "dept_name": "文書組/總務組",
+    "award_amount": null,
+    "budget_amount": 629000,
+    "unit_id": "3.79.1",
+    "unit_name": "臺北市政府秘書處",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.1",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.1&job_number=115021",
+    "unit_url": "/index/unit/3.79.1",
+    "url": "/index/case/3.79.1/115021/20261215/ttd-71426145",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxNDU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426382",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度支援科技設備監控業務委外勞務承攬採購案(YL1151205)",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "YL1151205",
+    "dept_name": "臺灣雲林地方檢察署",
+    "award_amount": null,
+    "budget_amount": 598856,
+    "unit_id": "A.11.10.15",
+    "unit_name": "臺灣雲林地方檢察署",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.11.10.15",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.11.10.15&job_number=YL1151205",
+    "unit_url": "/index/unit/A.11.10.15",
+    "url": "/index/case/A.11.10.15/YL1151205/20261215/ttd-71426382",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYzODI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425719",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度大甲及大安風景區公共設施整建工程委託設計監造技術服務",
+      "category": "勞務類8672-工程服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115121107",
+    "dept_name": "臺中市風景區管理所",
+    "award_amount": null,
+    "budget_amount": 1029618,
+    "unit_id": "3.87.30.1",
+    "unit_name": "臺中市風景區管理所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.87.30.1",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.87.30.1&job_number=115121107",
+    "unit_url": "/index/unit/3.87.30.1",
+    "url": "/index/case/3.87.30.1/115121107/20261215/ttd-71425719",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU3MTk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426141",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "竹南鎮公所115年年終業務檢討餐會採購案",
+      "category": "勞務類642-提供食物服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151211-1",
+    "dept_name": "本所行政室",
+    "award_amount": null,
+    "budget_amount": 294000,
+    "unit_id": "3.76.45.54",
+    "unit_name": "苗栗縣竹南鎮公所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.54",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.54&job_number=1151211-1",
+    "unit_url": "/index/unit/3.76.45.54",
+    "url": "/index/case/3.76.45.54/1151211-1/20261215/ttd-71426141",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxNDE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426229",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115學年度第2學期二年級戶外教育活動委託服務採購",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "sin11603",
+    "dept_name": "新北市新店區新和國民小學",
+    "award_amount": null,
+    "budget_amount": 165300,
+    "unit_id": "3.82.8.54",
+    "unit_name": "新北市新店區新和國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.8.54",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.8.54&job_number=sin11603",
+    "unit_url": "/index/unit/3.82.8.54",
+    "url": "/index/case/3.82.8.54/sin11603/20261215/ttd-71426229",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYyMjk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425426",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "南庄鄉116年度公墓伐草作業工程",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115-074",
+    "dept_name": "民政課",
+    "award_amount": null,
+    "budget_amount": 456000,
+    "unit_id": "3.76.45.61",
+    "unit_name": "苗栗縣南庄鄉公所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.61",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.61&job_number=115-074",
+    "unit_url": "/index/unit/3.76.45.61",
+    "url": "/index/case/3.76.45.61/115-074/20261215/ttd-71425426",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU0MjY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425458",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "嘉義縣警察局116年度「駐地安全監視錄影系統設備維修」採購案",
+      "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115079",
+    "dept_name": "嘉義縣警察局",
+    "award_amount": null,
+    "budget_amount": 600000,
+    "unit_id": "3.76.50.2",
+    "unit_name": "嘉義縣警察局",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.50.2",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.50.2&job_number=115079",
+    "unit_url": "/index/unit/3.76.50.2",
+    "url": "/index/case/3.76.50.2/115079/20261215/ttd-71425458",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU0NTg"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425699",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "足球場人工草面層整修工程設計監造委託服務",
+      "category": "勞務類8672-工程服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "m11514",
+    "dept_name": "彰化縣彰化市民生國民小學",
+    "award_amount": null,
+    "budget_amount": 157807,
+    "unit_id": "3.76.47.97.2",
+    "unit_name": "彰化縣彰化市民生國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.47.97.2",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.47.97.2&job_number=m11514",
+    "unit_url": "/index/unit/3.76.47.97.2",
+    "url": "/index/case/3.76.47.97.2/m11514/20261215/ttd-71425699",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU2OTk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426065",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度環境維護勞務委外採購案",
+      "category": "勞務類874-建築物清潔服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115Wenshan02",
+    "dept_name": "臺北市立文山幼兒園",
+    "award_amount": null,
+    "budget_amount": 900000,
+    "unit_id": "3.79.12.29",
+    "unit_name": "臺北市立文山幼兒園",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.12.29",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.12.29&job_number=115Wenshan02",
+    "unit_url": "/index/unit/3.79.12.29",
+    "url": "/index/case/3.79.12.29/115Wenshan02/20261215/ttd-71426065",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYwNjU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425469",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度校園事務性工作勞務委外採購案",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151210",
+    "dept_name": "高雄市苓雅區凱旋國民小學",
+    "award_amount": null,
+    "budget_amount": 513375,
+    "unit_id": "3.97.7.16",
+    "unit_name": "高雄市苓雅區凱旋國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.7.16",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.7.16&job_number=1151210",
+    "unit_url": "/index/unit/3.97.7.16",
+    "url": "/index/case/3.97.7.16/1151210/20261215/ttd-71425469",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU0Njk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425524",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度事務性工作勞務委外服務",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151214",
+    "dept_name": "高雄市鼓山區內惟國民小學",
+    "award_amount": null,
+    "budget_amount": 528000,
+    "unit_id": "3.97.7.38",
+    "unit_name": "高雄市鼓山區內惟國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.7.38",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.7.38&job_number=1151214",
+    "unit_url": "/index/unit/3.97.7.38",
+    "url": "/index/case/3.97.7.38/1151214/20261215/ttd-71425524",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU1MjQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425986",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115年度改善教學環境及設施設備-活動中心周邊地坪及設施改善工程委託設計監造",
+      "category": "勞務類8672-工程服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "hgjh1151108",
+    "dept_name": "花蓮縣立花崗國民中學",
+    "award_amount": null,
+    "budget_amount": 271537,
+    "unit_id": "3.76.55.96.2",
+    "unit_name": "花蓮縣立花崗國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.55.96.2",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.55.96.2&job_number=hgjh1151108",
+    "unit_url": "/index/unit/3.76.55.96.2",
+    "url": "/index/case/3.76.55.96.2/hgjh1151108/20261215/ttd-71425986",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU5ODY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426279",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度全人康復推進計畫人員委外勞務採購案(YL1151204)",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "YL1151204",
+    "dept_name": "臺灣雲林地方檢察署",
+    "award_amount": null,
+    "budget_amount": 1374033,
+    "unit_id": "A.11.10.15",
+    "unit_name": "臺灣雲林地方檢察署",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.11.10.15",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.11.10.15&job_number=YL1151204",
+    "unit_url": "/index/unit/A.11.10.15",
+    "url": "/index/case/A.11.10.15/YL1151204/20261215/ttd-71426279",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYyNzk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425810",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度庶務性工作委外勞務採購",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "jd1151214",
+    "dept_name": "新北市立正德國民中學",
+    "award_amount": null,
+    "budget_amount": 370800,
+    "unit_id": "3.82.5.94",
+    "unit_name": "新北市立正德國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.5.94",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.5.94&job_number=jd1151214",
+    "unit_url": "/index/unit/3.82.5.94",
+    "url": "/index/case/3.82.5.94/jd1151214/20261215/ttd-71425810",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU4MTA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426087",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年松山辦公大樓冰水主機維護保養案",
+      "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "116KG004",
+    "dept_name": "臺北市政府捷運工程局第二區工程處",
+    "award_amount": null,
+    "budget_amount": 230265,
+    "unit_id": "3.79.51.6",
+    "unit_name": "臺北市政府捷運工程局第二區工程處",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.51.6",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.51.6&job_number=116KG004",
+    "unit_url": "/index/unit/3.79.51.6",
+    "url": "/index/case/3.79.51.6/116KG004/20261215/ttd-71426087",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYwODc"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425744",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "基隆市立游泳池水質委外檢測服務案",
+      "category": "勞務類96-娛樂,文化,體育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "116C012",
+    "dept_name": "基隆市立體育場",
+    "award_amount": null,
+    "budget_amount": 470000,
+    "unit_id": "3.76.57.24",
+    "unit_name": "基隆市立體育場",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.57.24",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.57.24&job_number=116C012",
+    "unit_url": "/index/unit/3.76.57.24",
+    "url": "/index/case/3.76.57.24/116C012/20261215/ttd-71425744",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU3NDQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425754",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "115年度改善教學環境及設施設備修繕工程-校舍排水設施及教學行政大樓氣密窗改善工程委託設計監造技術服務勞務採購案",
+      "category": "勞務類8672-工程服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "szps1151202",
+    "dept_name": "花蓮縣秀林鄉三棧國民小學",
+    "award_amount": null,
+    "budget_amount": 385676,
+    "unit_id": "3.76.55.97.92",
+    "unit_name": "花蓮縣秀林鄉三棧國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.55.97.92",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.55.97.92&job_number=szps1151202",
+    "unit_url": "/index/unit/3.76.55.97.92",
+    "url": "/index/case/3.76.55.97.92/szps1151202/20261215/ttd-71425754",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU3NTQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426315",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度職工事務性工作勞務委外",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "KC1151215",
+    "dept_name": "總務處",
+    "award_amount": null,
+    "budget_amount": 1026750,
+    "unit_id": "3.97.5.80",
+    "unit_name": "高雄市立國昌國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.5.80",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.5.80&job_number=KC1151215",
+    "unit_url": "/index/unit/3.97.5.80",
+    "url": "/index/case/3.97.5.80/KC1151215/20261215/ttd-71426315",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYzMTU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425564",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度物理學系綜合物理館館舍清潔維護工作",
+      "category": "勞務類874-建築物清潔服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "SL-115114",
+    "dept_name": "國立清華大學",
+    "award_amount": null,
+    "budget_amount": 670000,
+    "unit_id": "3.9.22",
+    "unit_name": "國立清華大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.9.22",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.9.22&job_number=SL-115114",
+    "unit_url": "/index/unit/3.9.22",
+    "url": "/index/case/3.9.22/SL-115114/20261215/ttd-71425564",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU1NjQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426213",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年長者健康促進站採購案",
+      "category": "勞務類931-人類衛生服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115D50",
+    "dept_name": "保健科",
+    "award_amount": null,
+    "budget_amount": 1400000,
+    "unit_id": "3.87.14",
+    "unit_name": "臺中市政府衛生局",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.87.14",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.87.14&job_number=115D50",
+    "unit_url": "/index/unit/3.87.14",
+    "url": "/index/case/3.87.14/115D50/20261215/ttd-71426213",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYyMTM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425423",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度工友業務人力外包勞務採購",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "NH11605",
+    "dept_name": "臺北市立南湖高級中學",
+    "award_amount": null,
+    "budget_amount": 308000,
+    "unit_id": "3.79.5.73",
+    "unit_name": "臺北市立南湖高級中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.5.73",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.5.73&job_number=NH11605",
+    "unit_url": "/index/unit/3.79.5.73",
+    "url": "/index/case/3.79.5.73/NH11605/20261215/ttd-71425423",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU0MjM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426318",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度修復式司法方案專責個案管理人員委外勞務採購案(YL1151203)",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "YL1151203",
+    "dept_name": "臺灣雲林地方檢察署",
+    "award_amount": null,
+    "budget_amount": 652976,
+    "unit_id": "A.11.10.15",
+    "unit_name": "臺灣雲林地方檢察署",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.11.10.15",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.11.10.15&job_number=YL1151203",
+    "unit_url": "/index/unit/A.11.10.15",
+    "url": "/index/case/A.11.10.15/YL1151203/20261215/ttd-71426318",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYzMTg"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425908",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度新北市樹林區衛生所環境清潔委外服務採購案",
+      "category": "勞務類874-建築物清潔服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11504",
+    "dept_name": "新北市樹林區衛生所",
+    "award_amount": null,
+    "budget_amount": 419013,
+    "unit_id": "3.82.14.48",
+    "unit_name": "新北市樹林區衛生所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.14.48",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.14.48&job_number=11504",
+    "unit_url": "/index/unit/3.82.14.48",
+    "url": "/index/case/3.82.14.48/11504/20261215/ttd-71425908",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU5MDg"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425727",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "新北市三峽區大埔國小116年度學生交通車租賃暨隨車人員服務採購案",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11512002",
+    "dept_name": "新北市三峽區大埔國民小學",
+    "award_amount": null,
+    "budget_amount": 1380000,
+    "unit_id": "3.82.7.23",
+    "unit_name": "新北市三峽區大埔國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.7.23",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.7.23&job_number=11512002",
+    "unit_url": "/index/unit/3.82.7.23",
+    "url": "/index/case/3.82.7.23/11512002/20261215/ttd-71425727",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU3Mjc"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425512",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "11552",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11552",
+    "dept_name": "新北市板橋區江翠國民小學",
+    "award_amount": null,
+    "budget_amount": 376520,
+    "unit_id": "3.82.7.4",
+    "unit_name": "新北市板橋區江翠國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.7.4",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.7.4&job_number=11552",
+    "unit_url": "/index/unit/3.82.7.4",
+    "url": "/index/case/3.82.7.4/11552/20261215/ttd-71425512",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU1MTI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425571",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度校園事務性工作委外服務",
+      "category": "勞務類872-人力派遣服務(勞動派遣服務)",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115015",
+    "dept_name": "高雄市楠梓區加昌國民小學",
+    "award_amount": null,
+    "budget_amount": 558000,
+    "unit_id": "3.97.7.68",
+    "unit_name": "高雄市楠梓區加昌國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.7.68",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.7.68&job_number=115015",
+    "unit_url": "/index/unit/3.97.7.68",
+    "url": "/index/case/3.97.7.68/115015/20261215/ttd-71425571",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU1NzE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426103",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "竹後國小116年度工友人力委外勞務承攬採購",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151222",
+    "dept_name": "高雄市仁武區竹後國民小學",
+    "award_amount": null,
+    "budget_amount": 513375,
+    "unit_id": "3.97.9.23",
+    "unit_name": "高雄市仁武區竹後國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.9.23",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.9.23&job_number=1151222",
+    "unit_url": "/index/unit/3.97.9.23",
+    "url": "/index/case/3.97.9.23/1151222/20261215/ttd-71426103",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxMDM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426246",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "新竹市龍山國小116年度庶務委外人力勞務採購案",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151223",
+    "dept_name": "新竹市東區龍山國民小學",
+    "award_amount": null,
+    "budget_amount": 592989,
+    "unit_id": "3.76.58.97.38",
+    "unit_name": "新竹市東區龍山國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.58.97.38",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.58.97.38&job_number=1151223",
+    "unit_url": "/index/unit/3.76.58.97.38",
+    "url": "/index/case/3.76.58.97.38/1151223/20261215/ttd-71426246",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYyNDY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426336",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "述美國小學生午餐廚工勞務外包工作承攬(固定單價決標)",
+      "category": "勞務類642-提供食物服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "N115321230206",
+    "dept_name": "金門縣採購招標所",
+    "award_amount": null,
+    "budget_amount": 321300,
+    "unit_id": "3.71.2.63",
+    "unit_name": "金門縣採購招標所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.71.2.63",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.71.2.63&job_number=N115321230206",
+    "unit_url": "/index/unit/3.71.2.63",
+    "url": "/index/case/3.71.2.63/N115321230206/20261215/ttd-71426336",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYzMzY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425959",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "宜蘭縣議會116年議事暨行政應用資訊系統委外維護案",
+      "category": "勞務類842-軟體執行服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1150002989",
+    "dept_name": "宜蘭縣議會",
+    "award_amount": null,
+    "budget_amount": 349962,
+    "unit_id": "3.76.72",
+    "unit_name": "宜蘭縣議會",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.72",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.72&job_number=1150002989",
+    "unit_url": "/index/unit/3.76.72",
+    "url": "/index/case/3.76.72/1150002989/20261215/ttd-71425959",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU5NTk"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425654",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度校園事務性工作勞務委外採購案",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11505",
+    "dept_name": "高雄市鼓山區鼓岩國民小學",
+    "award_amount": null,
+    "budget_amount": 513375,
+    "unit_id": "3.97.7.37",
+    "unit_name": "高雄市鼓山區鼓岩國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.7.37",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.97.7.37&job_number=11505",
+    "unit_url": "/index/unit/3.97.7.37",
+    "url": "/index/case/3.97.7.37/11505/20261215/ttd-71425654",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU2NTQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426177",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "苗栗縣政中心116年度高低壓電氣設備保養維護案",
+      "category": "勞務類845-辦公室機器及設備(包括電腦)之維修服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115193f",
+    "dept_name": "行政處 庶務科",
+    "award_amount": null,
+    "budget_amount": 852180,
+    "unit_id": "3.76.45",
+    "unit_name": "苗栗縣政府",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45&job_number=115193f",
+    "unit_url": "/index/unit/3.76.45",
+    "url": "/index/case/3.76.45/115193f/20261215/ttd-71426177",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYxNzc"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426395",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "關山米產地品牌推廣委託服務案",
+      "category": "勞務類881-附帶於農、牧、林之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115F019",
+    "dept_name": "臺東縣關山鎮公所",
+    "award_amount": null,
+    "budget_amount": 700000,
+    "unit_id": "3.76.54.53",
+    "unit_name": "臺東縣關山鎮公所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.54.53",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.54.53&job_number=115F019",
+    "unit_url": "/index/unit/3.76.54.53",
+    "url": "/index/case/3.76.54.53/115F019/20261215/ttd-71426395",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYzOTU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425503",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "奈米壓痕機械性質分析儀維修一式",
+      "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "TXSC-116029",
+    "dept_name": "事務組",
+    "award_amount": null,
+    "budget_amount": 690257,
+    "unit_id": "3.10.4",
+    "unit_name": "國立臺灣科技大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.10.4",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.10.4&job_number=TXSC-116029",
+    "unit_url": "/index/unit/3.10.4",
+    "url": "/index/case/3.10.4/TXSC-116029/20261215/ttd-71425503",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU1MDM"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425951",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "甲醇萃取液總有機氟檢測",
+      "category": "勞務類8676-技術檢定與分析服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115FE031",
+    "dept_name": "環境治理研究中心",
+    "award_amount": null,
+    "budget_amount": 840000,
+    "unit_id": "A.23.5",
+    "unit_name": "國家環境研究院",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.23.5",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.23.5&job_number=115FE031",
+    "unit_url": "/index/unit/A.23.5",
+    "url": "/index/case/A.23.5/115FE031/20261215/ttd-71425951",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU5NTE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71426220",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "臺南市深坑國小、崇和國小暨文和實小三校116年度午餐運送勞務採購",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "skps1151214",
+    "dept_name": "臺南市關廟區深坑國民小學",
+    "award_amount": null,
+    "budget_amount": 413280,
+    "unit_id": "3.95.7.63",
+    "unit_name": "臺南市關廟區深坑國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.95.7.63",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.95.7.63&job_number=skps1151214",
+    "unit_url": "/index/unit/3.95.7.63",
+    "url": "/index/case/3.95.7.63/skps1151214/20261215/ttd-71426220",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjYyMjA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71425511",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116至117年度電氣設備定期檢測申報及維護",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151130",
+    "dept_name": "國立虎尾科技大學",
+    "award_amount": null,
+    "budget_amount": 1220415,
+    "unit_id": "3.92.39",
+    "unit_name": "國立虎尾科技大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.92.39",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.92.39&job_number=1151130",
+    "unit_url": "/index/unit/3.92.39",
+    "url": "/index/case/3.92.39/1151130/20261215/ttd-71425511",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU1MTE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71417308",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度檢驗科及周邊清潔維護",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "L11603",
+    "dept_name": "檢驗科",
+    "award_amount": null,
+    "budget_amount": 992000,
+    "unit_id": "3.79.14",
+    "unit_name": "臺北市政府衛生局",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.14",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.14&job_number=L11603",
+    "unit_url": "/index/unit/3.79.14",
+    "url": "/index/case/3.79.14/L11603/20261215/ttd-71417308",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTczMDg"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71423691",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "新北市瑞芳地政事務所116年度清潔維護委外服務",
+      "category": "勞務類874-建築物清潔服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "FF116-01",
+    "dept_name": "新北市瑞芳地政事務所",
+    "award_amount": null,
+    "budget_amount": 668000,
+    "unit_id": "3.82.16.28",
+    "unit_name": "新北市瑞芳地政事務所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.16.28",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.16.28&job_number=FF116-01",
+    "unit_url": "/index/unit/3.82.16.28",
+    "url": "/index/case/3.82.16.28/FF116-01/20261215/ttd-71423691",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjM2OTE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71406125",
+    "brief": {
+      "type": "公開取得報價單或企劃書公告",
+      "title": "116年度事務工友外包勞務採購案",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11523",
+    "dept_name": "臺北市大安區古亭國民小學",
+    "award_amount": null,
+    "budget_amount": 1104000,
+    "unit_id": "3.79.8.54",
+    "unit_name": "臺北市大安區古亭國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.8.54",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.8.54&job_number=11523",
+    "unit_url": "/index/unit/3.79.8.54",
+    "url": "/index/case/3.79.8.54/11523/20261215/ttd-71406125",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MDYxMjU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71423817",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "116年度1-7月學校庶務性工作勞務委外採購案-1",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "tces11509-1",
+    "dept_name": "新北市蘆洲區成功國民小學",
+    "award_amount": null,
+    "budget_amount": 448000,
+    "unit_id": "3.82.8.73",
+    "unit_name": "新北市蘆洲區成功國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.8.73",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.8.73&job_number=tces11509-1",
+    "unit_url": "/index/unit/3.82.8.73",
+    "url": "/index/case/3.82.8.73/tces11509-1/20261215/ttd-71423817",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjM4MTc"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71414622",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "屏東縣立東新國民中學游泳池促參履約管理委託專業服務案",
+      "category": "勞務類866-與管理顧問有關之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "dsjh11510",
+    "dept_name": "屏東縣立東新國民中學",
+    "award_amount": null,
+    "budget_amount": 1200000,
+    "unit_id": "3.76.53.96.39",
+    "unit_name": "屏東縣立東新國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.53.96.39",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.53.96.39&job_number=dsjh11510",
+    "unit_url": "/index/unit/3.76.53.96.39",
+    "url": "/index/case/3.76.53.96.39/dsjh11510/20261215/ttd-71414622",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTQ2MjI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71422105",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "臺南市協進國小115學年度1~5年級戶外教育勞務採購",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "B11504",
+    "dept_name": "總務處",
+    "award_amount": null,
+    "budget_amount": 542020,
+    "unit_id": "3.95.7.43",
+    "unit_name": "臺南市中西區協進國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.95.7.43",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.95.7.43&job_number=B11504",
+    "unit_url": "/index/unit/3.95.7.43",
+    "url": "/index/case/3.95.7.43/B11504/20261215/ttd-71422105",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjIxMDU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71422654",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "臺南市鹽水區月津國小-116年度學校午餐熟食運送勞務採購",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "YJ-1151211",
+    "dept_name": "臺南市鹽水區月津國民小學",
+    "award_amount": null,
+    "budget_amount": 157440,
+    "unit_id": "3.95.8.60",
+    "unit_name": "臺南市鹽水區月津國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.95.8.60",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.95.8.60&job_number=YJ-1151211",
+    "unit_url": "/index/unit/3.95.8.60",
+    "url": "/index/case/3.95.8.60/YJ-1151211/20261215/ttd-71422654",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjI2NTQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71422064",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "116年飲水機保養維護",
+      "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115085",
+    "dept_name": "國立聯合大學總務處",
+    "award_amount": null,
+    "budget_amount": 870000,
+    "unit_id": "3.92.35",
+    "unit_name": "國立聯合大學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.92.35",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.92.35&job_number=115085",
+    "unit_url": "/index/unit/3.92.35",
+    "url": "/index/case/3.92.35/115085/20261215/ttd-71422064",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjIwNjQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71420621",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "新北市八里區大崁國民小學116年度臺北港特定區文小二託管土地圍籬暨維護管理案",
+      "category": "勞務類92-教育服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "tkes1151211",
+    "dept_name": "新北市八里區大崁國民小學",
+    "award_amount": null,
+    "budget_amount": 633255,
+    "unit_id": "3.82.8.70",
+    "unit_name": "新北市八里區大崁國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.8.70",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.8.70&job_number=tkes1151211",
+    "unit_url": "/index/unit/3.82.8.70",
+    "url": "/index/case/3.82.8.70/tkes1151211/20261215/ttd-71420621",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjA2MjE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71420562",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "116年度環境清潔維護勞務採購案",
+      "category": "勞務類874-建築物清潔服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115002",
+    "dept_name": "桃園市八德區戶政事務所",
+    "award_amount": null,
+    "budget_amount": 546000,
+    "unit_id": "3.80.2.23",
+    "unit_name": "桃園市八德區戶政事務所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.80.2.23",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.80.2.23&job_number=115002",
+    "unit_url": "/index/unit/3.80.2.23",
+    "url": "/index/case/3.80.2.23/115002/20261215/ttd-71420562",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjA1NjI"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71423111",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "116年度臺南市玉井區層林國小與玉井國中、大內區二溪國小、南化區北寮國小四校聯合午餐熟食運送勞務採購",
+      "category": "勞務類71-陸地運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "LC115",
+    "dept_name": "臺南市玉井區層林國民小學",
+    "award_amount": null,
+    "budget_amount": 545000,
+    "unit_id": "3.95.7.82",
+    "unit_name": "臺南市玉井區層林國民小學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.95.7.82",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.95.7.82&job_number=LC115",
+    "unit_url": "/index/unit/3.95.7.82",
+    "url": "/index/case/3.95.7.82/LC115/20261215/ttd-71423111",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjMxMTE"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71423456",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "116年作業科勞務承攬採購",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151209",
+    "dept_name": "法務部矯正署臺南監獄",
+    "award_amount": null,
+    "budget_amount": 588000,
+    "unit_id": "3.11.94.11",
+    "unit_name": "法務部矯正署臺南監獄",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.11.94.11",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.11.94.11&job_number=1151209",
+    "unit_url": "/index/unit/3.11.94.11",
+    "url": "/index/case/3.11.94.11/1151209/20261215/ttd-71423456",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjM0NTY"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71421390",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "116年女籃隊赴日本沖繩移地訓練交流活動",
+      "category": "勞務類74-支援及輔助運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "1151211C",
+    "dept_name": "苗栗縣立竹南國民中學",
+    "award_amount": null,
+    "budget_amount": 647400,
+    "unit_id": "3.76.45.96.1",
+    "unit_name": "苗栗縣立竹南國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.96.1",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.96.1&job_number=1151211C",
+    "unit_url": "/index/unit/3.76.45.96.1",
+    "url": "/index/case/3.76.45.96.1/1151211C/20261215/ttd-71421390",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjEzOTA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71422575",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "116年度系統保全服務採購案",
+      "category": "勞務類873-調查及保安服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11566",
+    "dept_name": "宜蘭縣五結鄉公所",
+    "award_amount": null,
+    "budget_amount": 376400,
+    "unit_id": "3.76.42.59",
+    "unit_name": "宜蘭縣五結鄉公所",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.42.59",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.42.59&job_number=11566",
+    "unit_url": "/index/unit/3.76.42.59",
+    "url": "/index/case/3.76.42.59/11566/20261215/ttd-71422575",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjI1NzU"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71420444",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "國立臺灣美術館116年度《臺灣美術》學刊編排印製採購案",
+      "category": "勞務類884-附帶於製造業之服務(製造金屬產品、機械及設備除外)",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "116003",
+    "dept_name": "研究發展組",
+    "award_amount": null,
+    "budget_amount": 354060,
+    "unit_id": "A.25.7",
+    "unit_name": "國立臺灣美術館",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.25.7",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.25.7&job_number=116003",
+    "unit_url": "/index/unit/A.25.7",
+    "url": "/index/case/A.25.7/116003/20261215/ttd-71420444",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjA0NDQ"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71422620",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "116年度「家庭暴力與性侵害加害人處遇新進人員訓練」",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "M1602222",
+    "dept_name": "秘書處",
+    "award_amount": null,
+    "budget_amount": 1020000,
+    "unit_id": "A.21",
+    "unit_name": "衛生福利部",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.21",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.21&job_number=M1602222",
+    "unit_url": "/index/unit/A.21",
+    "url": "/index/case/A.21/M1602222/20261215/ttd-71422620",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjI2MjA"
+  },
+  {
+    "date": 20261215,
+    "filename": "ttd-71422593",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "116年度學生宿舍管理人員勞務採購招標",
+      "category": "勞務類97-其他服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "NH11527",
+    "dept_name": "臺北市立南湖高級中學",
+    "award_amount": null,
+    "budget_amount": 400000,
+    "unit_id": "3.79.5.73",
+    "unit_name": "臺北市立南湖高級中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.5.73",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.5.73&job_number=NH11527",
+    "unit_url": "/index/unit/3.79.5.73",
+    "url": "/index/case/3.79.5.73/NH11527/20261215/ttd-71422593",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjI1OTM"
+  }
+]
