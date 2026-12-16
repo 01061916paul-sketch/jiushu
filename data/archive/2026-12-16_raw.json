@@ -17395,32 +17395,6 @@
   },
   {
     "date": 20261216,
-    "filename": "ttd-71428427",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年新豐鄉北區村里聯絡道路路樹修剪及路容整理工程 (開口契約)",
-      "category": "勞務類8672-工程服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "PUMO-1160201D",
-    "dept_name": "新竹縣新豐鄉公所",
-    "award_amount": null,
-    "budget_amount": 455333,
-    "unit_id": "3.76.44.57",
-    "unit_name": "新竹縣新豐鄉公所",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.44.57",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.44.57&job_number=PUMO-1160201D",
-    "unit_url": "/index/unit/3.76.44.57",
-    "url": "/index/case/3.76.44.57/PUMO-1160201D/20261216/ttd-71428427",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mjg0Mjc"
-  },
-  {
-    "date": 20261216,
     "filename": "ttd-71428600",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -18019,32 +17993,6 @@
   },
   {
     "date": 20261216,
-    "filename": "ttd-71427443",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "臺南市日新國小116年度附設幼兒園明德分班護理服務勞務採購",
-      "category": "勞務類931-人類衛生服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "1151215",
-    "dept_name": "總務處",
-    "award_amount": null,
-    "budget_amount": 390400,
-    "unit_id": "3.95.7.8",
-    "unit_name": "臺南市南區日新國民小學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.95.7.8",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.95.7.8&job_number=1151215",
-    "unit_url": "/index/unit/3.95.7.8",
-    "url": "/index/case/3.95.7.8/1151215/20261216/ttd-71427443",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mjc0NDM"
-  },
-  {
-    "date": 20261216,
     "filename": "ttd-71428154",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -18354,32 +18302,6 @@
     "unit_url": "/index/unit/3.79.55",
     "url": "/index/case/3.79.55/FL116026/20261216/ttd-71428611",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mjg2MTE"
-  },
-  {
-    "date": 20261216,
-    "filename": "ttd-71427081",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年辦公場所清潔維護勞務採購",
-      "category": "勞務類874-建築物清潔服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "WH11602",
-    "dept_name": "臺北市萬華區健康服務中心",
-    "award_amount": null,
-    "budget_amount": 216000,
-    "unit_id": "3.79.14.60",
-    "unit_name": "臺北市萬華區健康服務中心",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.14.60",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.14.60&job_number=WH11602",
-    "unit_url": "/index/unit/3.79.14.60",
-    "url": "/index/case/3.79.14.60/WH11602/20261216/ttd-71427081",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjcwODE"
   },
   {
     "date": 20261216,
@@ -20044,32 +19966,6 @@
     "unit_url": "/index/unit/3.80.51",
     "url": "/index/case/3.80.51/116-TY-010/20261216/ttd-71427208",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjcyMDg"
-  },
-  {
-    "date": 20261216,
-    "filename": "ttd-71427354",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "供水設備維護",
-      "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "ND16017P013",
-    "dept_name": "國軍桃園總醫院",
-    "award_amount": null,
-    "budget_amount": 552400,
-    "unit_id": "3.5.11",
-    "unit_name": "國防部軍醫局",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.5.11",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.5.11&job_number=ND16017P013",
-    "unit_url": "/index/unit/3.5.11",
-    "url": "/index/case/3.5.11/ND16017P013/20261216/ttd-71427354",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjczNTQ"
   },
   {
     "date": 20261216,
