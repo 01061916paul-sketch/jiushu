@@ -17109,32 +17109,6 @@
   },
   {
     "date": 20261216,
-    "filename": "ttd-71427840",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度南三村災害搶險搶修(含C2類災後復建工程)委託設計監造技術服務",
-      "category": "勞務類8672-工程服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "1150D0007797",
-    "dept_name": "建設課",
-    "award_amount": null,
-    "budget_amount": 376934,
-    "unit_id": "3.76.45.63",
-    "unit_name": "苗栗縣三義鄉公所",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.63",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.63&job_number=1150D0007797",
-    "unit_url": "/index/unit/3.76.45.63",
-    "url": "/index/case/3.76.45.63/1150D0007797/20261216/ttd-71427840",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mjc4NDA"
-  },
-  {
-    "date": 20261216,
     "filename": "ttd-71428413",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -18903,32 +18877,6 @@
   },
   {
     "date": 20261216,
-    "filename": "ttd-71428100",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "和美鎮長盃戰鬥陀螺爭霸賽暨歡樂市集派對",
-      "category": "勞務類96-娛樂,文化,體育服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "16024B",
-    "dept_name": "彰化縣和美鎮公所",
-    "award_amount": null,
-    "budget_amount": 700000,
-    "unit_id": "3.76.47.53",
-    "unit_name": "彰化縣和美鎮公所",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.47.53",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.47.53&job_number=16024B",
-    "unit_url": "/index/unit/3.76.47.53",
-    "url": "/index/case/3.76.47.53/16024B/20261216/ttd-71428100",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjgxMDA"
-  },
-  {
-    "date": 20261216,
     "filename": "ttd-71427698",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -20151,32 +20099,6 @@
   },
   {
     "date": 20261216,
-    "filename": "ttd-71425731",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度金城鎮公所清潔車輛租用車隊管理監控系統",
-      "category": "勞務類843-資料處理服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "1151210",
-    "dept_name": "金門縣金城鎮公所",
-    "award_amount": null,
-    "budget_amount": 449400,
-    "unit_id": "3.71.1.1",
-    "unit_name": "金門縣金城鎮公所",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.71.1.1",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.71.1.1&job_number=1151210",
-    "unit_url": "/index/unit/3.71.1.1",
-    "url": "/index/case/3.71.1.1/1151210/20261216/ttd-71425731",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjU3MzE"
-  },
-  {
-    "date": 20261216,
     "filename": "ttd-71423460",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -20356,58 +20278,6 @@
     "unit_url": "/index/unit/3.95.14",
     "url": "/index/case/3.95.14/1150158603/20261216/ttd-71423915",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjM5MTU"
-  },
-  {
-    "date": 20261216,
-    "filename": "ttd-71423796",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度捷英文物館清潔人力外包",
-      "category": "勞務類874-建築物清潔服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "SL-115140",
-    "dept_name": "國立清華大學",
-    "award_amount": null,
-    "budget_amount": 300000,
-    "unit_id": "3.9.22",
-    "unit_name": "國立清華大學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.9.22",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.9.22&job_number=SL-115140",
-    "unit_url": "/index/unit/3.9.22",
-    "url": "/index/case/3.9.22/SL-115140/20261216/ttd-71423796",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjM3OTY"
-  },
-  {
-    "date": 20261216,
-    "filename": "ttd-71423709",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "臺中市立豐陽國民中學115學年度二年級戶外教育-隔宿露營活動委託專業服務採購案",
-      "category": "勞務類641-旅館及其他住宿服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "1151215",
-    "dept_name": "臺中市立豐陽國民中學",
-    "award_amount": null,
-    "budget_amount": 738276,
-    "unit_id": "3.87.6.13",
-    "unit_name": "臺中市立豐陽國民中學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.87.6.13",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.87.6.13&job_number=1151215",
-    "unit_url": "/index/unit/3.87.6.13",
-    "url": "/index/case/3.87.6.13/1151215/20261216/ttd-71423709",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjM3MDk"
   },
   {
     "date": 20261216,
