@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T10:32:27",
+  "updated_at": "2026-12-17T18:02:24",
   "summary": {
-    "total": 790,
+    "total": 787,
     "A": 13,
-    "B": 124,
-    "C": 653
+    "B": 123,
+    "C": 651
   },
   "A": [
     {
@@ -3589,7 +3589,7 @@
       "qualification": ""
     },
     {
-      "idx": 776,
+      "idx": 775,
       "date": "2026-12-17",
       "unit_id": "3.79.7.48",
       "org": "臺北市大同區大龍國民小學",
@@ -3616,7 +3616,7 @@
       "qualification": ""
     },
     {
-      "idx": 780,
+      "idx": 779,
       "date": "2026-12-17",
       "unit_id": "A.21.2",
       "org": "衛生福利部食品藥物管理署",
@@ -3643,7 +3643,7 @@
       "qualification": ""
     },
     {
-      "idx": 783,
+      "idx": 782,
       "date": "2026-12-17",
       "unit_id": "A.5.7",
       "org": "國防部全民防衛動員署",
@@ -3667,33 +3667,6 @@
       "bid_bond": "否",
       "doc_fee": "20元",
       "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA1ODk",
-      "qualification": ""
-    },
-    {
-      "idx": 786,
-      "date": "2026-12-17",
-      "unit_id": "3.82.4.96",
-      "org": "新北市立金山高級中學",
-      "cno": "115036",
-      "name": "116年度庶務委外勞務採購",
-      "category": "勞務類872-人力派遣服務(勞動派遣服務)",
-      "method": "公開取得報價單或企劃書公告",
-      "grade": "B",
-      "reason": "列表資訊不足待確認",
-      "quasi_a": false,
-      "unit_name": "新北市立金山高級中學",
-      "contact": "王先生",
-      "phone": "(02)24982028#410",
-      "email": "general@cshs.ntpc.edu.tw",
-      "address": "208 新北市 金山區 文化二路二號",
-      "budget": "876,000元",
-      "pub_date": "115/12/17",
-      "end_date": "115/12/23 10:00",
-      "award_method": "參考最有利標精神",
-      "performance_bond": "否",
-      "bid_bond": "否",
-      "doc_fee": "20元",
-      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA2MzE",
       "qualification": ""
     }
   ],

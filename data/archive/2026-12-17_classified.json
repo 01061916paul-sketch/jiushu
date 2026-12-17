@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T10:32:27",
+  "updated_at": "2026-12-17T18:02:24",
   "summary": {
-    "total": 790,
+    "total": 787,
     "A": 13,
-    "B": 124,
-    "C": 653
+    "B": 123,
+    "C": 651
   },
   "A": [
     {
@@ -3589,7 +3589,7 @@
       "qualification": ""
     },
     {
-      "idx": 776,
+      "idx": 775,
       "date": "2026-12-17",
       "unit_id": "3.79.7.48",
       "org": "臺北市大同區大龍國民小學",
@@ -3616,7 +3616,7 @@
       "qualification": ""
     },
     {
-      "idx": 780,
+      "idx": 779,
       "date": "2026-12-17",
       "unit_id": "A.21.2",
       "org": "衛生福利部食品藥物管理署",
@@ -3643,7 +3643,7 @@
       "qualification": ""
     },
     {
-      "idx": 783,
+      "idx": 782,
       "date": "2026-12-17",
       "unit_id": "A.5.7",
       "org": "國防部全民防衛動員署",
@@ -3667,33 +3667,6 @@
       "bid_bond": "否",
       "doc_fee": "20元",
       "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA1ODk",
-      "qualification": ""
-    },
-    {
-      "idx": 786,
-      "date": "2026-12-17",
-      "unit_id": "3.82.4.96",
-      "org": "新北市立金山高級中學",
-      "cno": "115036",
-      "name": "116年度庶務委外勞務採購",
-      "category": "勞務類872-人力派遣服務(勞動派遣服務)",
-      "method": "公開取得報價單或企劃書公告",
-      "grade": "B",
-      "reason": "列表資訊不足待確認",
-      "quasi_a": false,
-      "unit_name": "新北市立金山高級中學",
-      "contact": "王先生",
-      "phone": "(02)24982028#410",
-      "email": "general@cshs.ntpc.edu.tw",
-      "address": "208 新北市 金山區 文化二路二號",
-      "budget": "876,000元",
-      "pub_date": "115/12/17",
-      "end_date": "115/12/23 10:00",
-      "award_method": "參考最有利標精神",
-      "performance_bond": "否",
-      "bid_bond": "否",
-      "doc_fee": "20元",
-      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA2MzE",
       "qualification": ""
     }
   ],
@@ -9531,7 +9504,7 @@
       "reason": "需專業人員：庶務人力派遣"
     },
     {
-      "idx": 777,
+      "idx": 776,
       "date": "2026-12-17",
       "unit_id": "A.21.2",
       "org": "衛生福利部食品藥物管理署",
@@ -9543,7 +9516,7 @@
       "reason": "名稱含 SKILL 排除詞（手冊/指引/調查評估/維護/維運/檢驗等）"
     },
     {
-      "idx": 778,
+      "idx": 777,
       "date": "2026-12-17",
       "unit_id": "3.82.58",
       "org": "新北市三峽區公所",
@@ -9555,7 +9528,7 @@
       "reason": "名稱含 SKILL 排除詞（手冊/指引/調查評估/維護/維運/檢驗等）"
     },
     {
-      "idx": 779,
+      "idx": 778,
       "date": "2026-12-17",
       "unit_id": "A.21.2",
       "org": "衛生福利部食品藥物管理署",
@@ -9567,7 +9540,7 @@
       "reason": "名稱含 SKILL 排除詞（手冊/指引/調查評估/維護/維運/檢驗等）"
     },
     {
-      "idx": 781,
+      "idx": 780,
       "date": "2026-12-17",
       "unit_id": "3.80.8.11",
       "org": "桃園市大溪區仁和國民小學",
@@ -9579,7 +9552,7 @@
       "reason": "名稱含 SKILL 排除詞（手冊/指引/調查評估/維護/維運/檢驗等）"
     },
     {
-      "idx": 782,
+      "idx": 781,
       "date": "2026-12-17",
       "unit_id": "A.21.100.48",
       "org": "衛生福利部玉里醫院",
@@ -9591,7 +9564,7 @@
       "reason": "非九澍服務類別（勞務類886）"
     },
     {
-      "idx": 784,
+      "idx": 783,
       "date": "2026-12-17",
       "unit_id": "3.79.5.73",
       "org": "臺北市立南湖高級中學",
@@ -9603,7 +9576,7 @@
       "reason": "非九澍服務類別（勞務類873）"
     },
     {
-      "idx": 785,
+      "idx": 784,
       "date": "2026-12-17",
       "unit_id": "3.79.8.40",
       "org": "臺北市信義區興雅國民小學",
@@ -9615,19 +9588,7 @@
       "reason": "需專業人員：體育休閒"
     },
     {
-      "idx": 787,
-      "date": "2026-12-17",
-      "unit_id": "3.82.29.2",
-      "org": "新北市政府交通事件裁決處",
-      "cno": "115-12-01A",
-      "name": "116年度水電及空調設備維護保養採購案",
-      "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
-      "method": "公開取得報價單或企劃書公告",
-      "grade": "C",
-      "reason": "非九澍服務類別（勞務類886）"
-    },
-    {
-      "idx": 788,
+      "idx": 785,
       "date": "2026-12-17",
       "unit_id": "3.49",
       "org": "中央選舉委員會",
@@ -9639,7 +9600,7 @@
       "reason": "需專業人員：清潔環衛"
     },
     {
-      "idx": 789,
+      "idx": 786,
       "date": "2026-12-17",
       "unit_id": "3.82.27.4",
       "org": "新北市政府動物保護防疫處",
@@ -9651,7 +9612,7 @@
       "reason": "需專業人員：醫療"
     },
     {
-      "idx": 790,
+      "idx": 787,
       "date": "2026-12-17",
       "unit_id": "3.95.7.93",
       "org": "臺南市麻豆區大山國民小學",
@@ -13836,33 +13797,6 @@
       "bid_bond": "否",
       "doc_fee": "20元",
       "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA0MTM",
-      "qualification": ""
-    },
-    {
-      "idx": 775,
-      "date": "2026-12-17",
-      "unit_id": "A.1.1.17",
-      "org": "內政部警政署保安警察第七總隊",
-      "cno": "7spc-115d02",
-      "name": "內政部警政署保安警察第七總隊第八大隊116年勞務外包(廳舍清潔)採購案。",
-      "category": "勞務類97-其他服務",
-      "method": "公開取得報價單或企劃書公告",
-      "grade": "C",
-      "reason": "單純價格戰（最低標）",
-      "quasi_a": false,
-      "unit_name": "第八大隊",
-      "contact": "戴德明",
-      "phone": "(08)8861331#310",
-      "email": "p8052@7spc.npa.gov.tw",
-      "address": "946 屏東縣 恆春鎮 墾丁路272號",
-      "budget": "458,000元",
-      "pub_date": "115/12/17",
-      "end_date": "115/12/22 17:00",
-      "award_method": "最低標",
-      "performance_bond": "否",
-      "bid_bond": "否",
-      "doc_fee": "20元",
-      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA1NDE",
       "qualification": ""
     }
   ]

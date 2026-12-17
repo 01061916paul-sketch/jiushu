@@ -20125,32 +20125,6 @@
   },
   {
     "date": 20261217,
-    "filename": "ttd-71430541",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "內政部警政署保安警察第七總隊第八大隊116年勞務外包(廳舍清潔)採購案。",
-      "category": "勞務類97-其他服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "7spc-115d02",
-    "dept_name": "第八大隊",
-    "award_amount": null,
-    "budget_amount": 458000,
-    "unit_id": "A.1.1.17",
-    "unit_name": "內政部警政署保安警察第七總隊",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.1.1.17",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.1.1.17&job_number=7spc-115d02",
-    "unit_url": "/index/unit/A.1.1.17",
-    "url": "/index/case/A.1.1.17/7spc-115d02/20261217/ttd-71430541",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA1NDE"
-  },
-  {
-    "date": 20261217,
     "filename": "ttd-71430544",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -20408,58 +20382,6 @@
     "unit_url": "/index/unit/3.79.8.40",
     "url": "/index/case/3.79.8.40/hyps116S02/20261217/ttd-71430607",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA2MDc"
-  },
-  {
-    "date": 20261217,
-    "filename": "ttd-71430631",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度庶務委外勞務採購",
-      "category": "勞務類872-人力派遣服務(勞動派遣服務)",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "115036",
-    "dept_name": "新北市立金山高級中學",
-    "award_amount": null,
-    "budget_amount": 876000,
-    "unit_id": "3.82.4.96",
-    "unit_name": "新北市立金山高級中學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.4.96",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.4.96&job_number=115036",
-    "unit_url": "/index/unit/3.82.4.96",
-    "url": "/index/case/3.82.4.96/115036/20261217/ttd-71430631",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA2MzE"
-  },
-  {
-    "date": 20261217,
-    "filename": "ttd-71430642",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度水電及空調設備維護保養採購案",
-      "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "115-12-01A",
-    "dept_name": "新北市政府交通事件裁決處",
-    "award_amount": null,
-    "budget_amount": 746208,
-    "unit_id": "3.82.29.2",
-    "unit_name": "新北市政府交通事件裁決處",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.29.2",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.82.29.2&job_number=115-12-01A",
-    "unit_url": "/index/unit/3.82.29.2",
-    "url": "/index/case/3.82.29.2/115-12-01A/20261217/ttd-71430642",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA2NDI"
   },
   {
     "date": 20261217,
