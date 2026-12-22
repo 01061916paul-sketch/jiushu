@@ -1,15 +1,15 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T10:29:14",
+  "updated_at": "2026-12-22T18:21:58",
   "summary": {
-    "total": 584,
+    "total": 578,
     "A": 22,
-    "B": 93,
-    "C": 469
+    "B": 92,
+    "C": 464
   },
   "A": [
     {
-      "idx": 168,
+      "idx": 205,
       "date": "2026-12-22",
       "unit_id": "A.13.6.13",
       "org": "經濟部水利署第三河川分署",
@@ -35,7 +35,7 @@
       "qualification": ""
     },
     {
-      "idx": 183,
+      "idx": 220,
       "date": "2026-12-22",
       "unit_id": "A.13.6.13",
       "org": "經濟部水利署第三河川分署",
@@ -61,7 +61,7 @@
       "qualification": ""
     },
     {
-      "idx": 218,
+      "idx": 255,
       "date": "2026-12-22",
       "unit_id": "3.76.48",
       "org": "南投縣政府",
@@ -87,7 +87,7 @@
       "qualification": ""
     },
     {
-      "idx": 188,
+      "idx": 225,
       "date": "2026-12-22",
       "unit_id": "3.92.1.26",
       "org": "國立虎尾高級中學",
@@ -139,7 +139,7 @@
       "qualification": ""
     },
     {
-      "idx": 155,
+      "idx": 192,
       "date": "2026-12-22",
       "unit_id": "A.31",
       "org": "運動部",
@@ -165,7 +165,7 @@
       "qualification": ""
     },
     {
-      "idx": 232,
+      "idx": 269,
       "date": "2026-12-22",
       "unit_id": "3.76.53",
       "org": "屏東縣政府",
@@ -191,7 +191,7 @@
       "qualification": ""
     },
     {
-      "idx": 251,
+      "idx": 288,
       "date": "2026-12-22",
       "unit_id": "A.23.1",
       "org": "環境部氣候變遷署",
@@ -217,7 +217,7 @@
       "qualification": ""
     },
     {
-      "idx": 257,
+      "idx": 294,
       "date": "2026-12-22",
       "unit_id": "A.15.1",
       "org": "交通部觀光署",
@@ -243,7 +243,7 @@
       "qualification": ""
     },
     {
-      "idx": 286,
+      "idx": 323,
       "date": "2026-12-22",
       "unit_id": "3.76.53.77",
       "org": "屏東縣霧臺鄉公所",
@@ -269,7 +269,7 @@
       "qualification": ""
     },
     {
-      "idx": 534,
+      "idx": 532,
       "date": "2026-12-22",
       "unit_id": "A.100.4",
       "org": "核能安全委員會",
@@ -295,7 +295,7 @@
       "qualification": ""
     },
     {
-      "idx": 156,
+      "idx": 193,
       "date": "2026-12-22",
       "unit_id": "3.13.20",
       "org": "經濟部水利署",
@@ -321,7 +321,7 @@
       "qualification": ""
     },
     {
-      "idx": 180,
+      "idx": 217,
       "date": "2026-12-22",
       "unit_id": "3.82.11.1",
       "org": "新北市政府採購處",
@@ -347,7 +347,7 @@
       "qualification": ""
     },
     {
-      "idx": 190,
+      "idx": 227,
       "date": "2026-12-22",
       "unit_id": "3.80.11",
       "org": "桃園市政府工務局",
@@ -373,7 +373,7 @@
       "qualification": ""
     },
     {
-      "idx": 230,
+      "idx": 267,
       "date": "2026-12-22",
       "unit_id": "3.76.44.58",
       "org": "新竹縣芎林鄉公所",
@@ -399,7 +399,7 @@
       "qualification": ""
     },
     {
-      "idx": 233,
+      "idx": 270,
       "date": "2026-12-22",
       "unit_id": "A.21.2",
       "org": "衛生福利部食品藥物管理署",
@@ -425,7 +425,7 @@
       "qualification": ""
     },
     {
-      "idx": 237,
+      "idx": 274,
       "date": "2026-12-22",
       "unit_id": "A.15.1.4",
       "org": "交通部觀光署大鵬灣國家風景區管理處",
@@ -451,7 +451,7 @@
       "qualification": ""
     },
     {
-      "idx": 240,
+      "idx": 277,
       "date": "2026-12-22",
       "unit_id": "A.17.4",
       "org": "勞動部職業安全衛生署",
@@ -477,7 +477,7 @@
       "qualification": ""
     },
     {
-      "idx": 243,
+      "idx": 280,
       "date": "2026-12-22",
       "unit_id": "3.80.4.3",
       "org": "桃園市立圖書館",
@@ -503,7 +503,7 @@
       "qualification": ""
     },
     {
-      "idx": 259,
+      "idx": 296,
       "date": "2026-12-22",
       "unit_id": "3.76.58.36",
       "org": "新竹市青年發展中心",
@@ -529,7 +529,7 @@
       "qualification": ""
     },
     {
-      "idx": 280,
+      "idx": 317,
       "date": "2026-12-22",
       "unit_id": "A.15.1",
       "org": "交通部觀光署",
@@ -555,7 +555,7 @@
       "qualification": ""
     },
     {
-      "idx": 578,
+      "idx": 574,
       "date": "2026-12-22",
       "unit_id": "3.80.30",
       "org": "桃園市政府觀光旅遊局",
@@ -610,7 +610,7 @@
       "qualification": ""
     },
     {
-      "idx": 569,
+      "idx": 534,
       "date": "2026-12-22",
       "unit_id": "A.19.4.2",
       "org": "農業部林業及自然保育署臺中分署",
@@ -637,7 +637,7 @@
       "qualification": ""
     },
     {
-      "idx": 215,
+      "idx": 252,
       "date": "2026-12-22",
       "unit_id": "A.25.5",
       "org": "國立中正紀念堂管理處",
@@ -664,7 +664,7 @@
       "qualification": ""
     },
     {
-      "idx": 474,
+      "idx": 475,
       "date": "2026-12-22",
       "unit_id": "08215026",
       "org": "高雄市立美術館",
@@ -691,7 +691,7 @@
       "qualification": ""
     },
     {
-      "idx": 140,
+      "idx": 177,
       "date": "2026-12-22",
       "unit_id": "3.82.27",
       "org": "新北市政府農業局",
@@ -718,7 +718,7 @@
       "qualification": ""
     },
     {
-      "idx": 200,
+      "idx": 237,
       "date": "2026-12-22",
       "unit_id": "3.82.7.77",
       "org": "新北市新店區大豐國民小學",
@@ -745,7 +745,7 @@
       "qualification": ""
     },
     {
-      "idx": 255,
+      "idx": 292,
       "date": "2026-12-22",
       "unit_id": "3.76.54",
       "org": "臺東縣政府",
@@ -772,7 +772,7 @@
       "qualification": ""
     },
     {
-      "idx": 279,
+      "idx": 316,
       "date": "2026-12-22",
       "unit_id": "3.82.11.1",
       "org": "新北市政府採購處",
@@ -826,7 +826,7 @@
       "qualification": ""
     },
     {
-      "idx": 131,
+      "idx": 168,
       "date": "2026-12-22",
       "unit_id": "3.87.69",
       "org": "臺中市大肚區公所",
@@ -853,7 +853,7 @@
       "qualification": ""
     },
     {
-      "idx": 162,
+      "idx": 199,
       "date": "2026-12-22",
       "unit_id": "A.25.1",
       "org": "文化部文化資產局",
@@ -880,7 +880,7 @@
       "qualification": ""
     },
     {
-      "idx": 166,
+      "idx": 203,
       "date": "2026-12-22",
       "unit_id": "A.13.6.13",
       "org": "經濟部水利署第三河川分署",
@@ -907,7 +907,7 @@
       "qualification": ""
     },
     {
-      "idx": 173,
+      "idx": 210,
       "date": "2026-12-22",
       "unit_id": "A.19.9",
       "org": "農業部農業試驗所",
@@ -934,7 +934,7 @@
       "qualification": ""
     },
     {
-      "idx": 189,
+      "idx": 226,
       "date": "2026-12-22",
       "unit_id": "A.10.9L",
       "org": "國立彰化特殊教育學校",
@@ -961,7 +961,7 @@
       "qualification": ""
     },
     {
-      "idx": 199,
+      "idx": 236,
       "date": "2026-12-22",
       "unit_id": "A.13.6.14",
       "org": "經濟部水利署第四河川分署",
@@ -988,7 +988,7 @@
       "qualification": ""
     },
     {
-      "idx": 209,
+      "idx": 246,
       "date": "2026-12-22",
       "unit_id": "A.23.4",
       "org": "環境部環境管理署",
@@ -1285,7 +1285,7 @@
       "qualification": ""
     },
     {
-      "idx": 526,
+      "idx": 525,
       "date": "2026-12-22",
       "unit_id": "3.76.48.51",
       "org": "南投縣南投市公所",
@@ -1312,7 +1312,7 @@
       "qualification": ""
     },
     {
-      "idx": 558,
+      "idx": 557,
       "date": "2026-12-22",
       "unit_id": "3.76.45.34",
       "org": "苗栗縣動物保護防疫所",
@@ -1339,7 +1339,7 @@
       "qualification": ""
     },
     {
-      "idx": 582,
+      "idx": 567,
       "date": "2026-12-22",
       "unit_id": "A.25.8",
       "org": "國立臺灣工藝研究發展中心",
@@ -1366,7 +1366,34 @@
       "qualification": ""
     },
     {
-      "idx": 136,
+      "idx": 20,
+      "date": "2026-12-22",
+      "unit_id": "A.19",
+      "org": "農業部",
+      "cno": "116J17",
+      "name": "2027國家農業科學獎選拔及成果發散計畫採購案",
+      "category": "勞務類911-政府行政服務",
+      "method": "公開招標公告",
+      "grade": "B",
+      "reason": "列表資訊不足待確認",
+      "quasi_a": false,
+      "unit_name": "農業科技司（前瞻規劃科）",
+      "contact": "張孝仁",
+      "phone": "(02)23126024",
+      "email": "og6024@moa.gov.tw",
+      "address": "100 臺北市 中正區 南海路37號",
+      "budget": "5,000,000元",
+      "pub_date": "115/12/22",
+      "end_date": "116/01/04 17:00",
+      "award_method": "最有利標",
+      "performance_bond": "否",
+      "bid_bond": "否",
+      "doc_fee": "20元",
+      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzM4Mzc",
+      "qualification": ""
+    },
+    {
+      "idx": 173,
       "date": "2026-12-22",
       "unit_id": "A.19",
       "org": "農業部",
@@ -1393,7 +1420,7 @@
       "qualification": ""
     },
     {
-      "idx": 143,
+      "idx": 180,
       "date": "2026-12-22",
       "unit_id": "A.47.3",
       "org": "國家海洋研究院",
@@ -1420,7 +1447,7 @@
       "qualification": ""
     },
     {
-      "idx": 144,
+      "idx": 181,
       "date": "2026-12-22",
       "unit_id": "A.47.3",
       "org": "國家海洋研究院",
@@ -1447,7 +1474,7 @@
       "qualification": ""
     },
     {
-      "idx": 151,
+      "idx": 188,
       "date": "2026-12-22",
       "unit_id": "A.21.4",
       "org": "衛生福利部國民健康署",
@@ -1474,7 +1501,7 @@
       "qualification": ""
     },
     {
-      "idx": 160,
+      "idx": 197,
       "date": "2026-12-22",
       "unit_id": "A.31",
       "org": "運動部",
@@ -1501,7 +1528,7 @@
       "qualification": ""
     },
     {
-      "idx": 164,
+      "idx": 201,
       "date": "2026-12-22",
       "unit_id": "3.76.60.3.4",
       "org": "嘉義市政府衛生局",
@@ -1528,7 +1555,7 @@
       "qualification": ""
     },
     {
-      "idx": 170,
+      "idx": 207,
       "date": "2026-12-22",
       "unit_id": "3.82.8.73",
       "org": "新北市蘆洲區成功國民小學",
@@ -1555,7 +1582,7 @@
       "qualification": ""
     },
     {
-      "idx": 175,
+      "idx": 212,
       "date": "2026-12-22",
       "unit_id": "3.76.58.3",
       "org": "新竹市衛生局",
@@ -1582,7 +1609,7 @@
       "qualification": ""
     },
     {
-      "idx": 176,
+      "idx": 213,
       "date": "2026-12-22",
       "unit_id": "A.21",
       "org": "衛生福利部",
@@ -1609,7 +1636,7 @@
       "qualification": ""
     },
     {
-      "idx": 185,
+      "idx": 222,
       "date": "2026-12-22",
       "unit_id": "A.13.5",
       "org": "經濟部中小及新創企業署",
@@ -1636,7 +1663,7 @@
       "qualification": ""
     },
     {
-      "idx": 187,
+      "idx": 224,
       "date": "2026-12-22",
       "unit_id": "A.19.5.4",
       "org": "農業部農村發展及水土保持署臺南分署",
@@ -1663,7 +1690,7 @@
       "qualification": ""
     },
     {
-      "idx": 196,
+      "idx": 233,
       "date": "2026-12-22",
       "unit_id": "A.31",
       "org": "運動部",
@@ -1690,7 +1717,7 @@
       "qualification": ""
     },
     {
-      "idx": 210,
+      "idx": 247,
       "date": "2026-12-22",
       "unit_id": "A.19.4.7",
       "org": "農業部林業及自然保育署花蓮分署",
@@ -1717,7 +1744,7 @@
       "qualification": ""
     },
     {
-      "idx": 214,
+      "idx": 251,
       "date": "2026-12-22",
       "unit_id": "3.76.58.20",
       "org": "新竹市消防局",
@@ -1744,7 +1771,7 @@
       "qualification": ""
     },
     {
-      "idx": 216,
+      "idx": 253,
       "date": "2026-12-22",
       "unit_id": "3.76.50",
       "org": "嘉義縣政府",
@@ -1771,7 +1798,7 @@
       "qualification": ""
     },
     {
-      "idx": 217,
+      "idx": 254,
       "date": "2026-12-22",
       "unit_id": "3.76.58",
       "org": "新竹市政府",
@@ -1798,7 +1825,7 @@
       "qualification": ""
     },
     {
-      "idx": 222,
+      "idx": 259,
       "date": "2026-12-22",
       "unit_id": "A.42",
       "org": "國家科學及技術委員會",
@@ -1825,7 +1852,7 @@
       "qualification": ""
     },
     {
-      "idx": 227,
+      "idx": 264,
       "date": "2026-12-22",
       "unit_id": "3.76.53",
       "org": "屏東縣政府",
@@ -1852,7 +1879,7 @@
       "qualification": ""
     },
     {
-      "idx": 228,
+      "idx": 265,
       "date": "2026-12-22",
       "unit_id": "A.13.5",
       "org": "經濟部中小及新創企業署",
@@ -1879,7 +1906,7 @@
       "qualification": ""
     },
     {
-      "idx": 231,
+      "idx": 268,
       "date": "2026-12-22",
       "unit_id": "3.76.53",
       "org": "屏東縣政府",
@@ -1906,7 +1933,7 @@
       "qualification": ""
     },
     {
-      "idx": 235,
+      "idx": 272,
       "date": "2026-12-22",
       "unit_id": "98229985A",
       "org": "財團法人桃園市文化基金會",
@@ -1933,7 +1960,7 @@
       "qualification": ""
     },
     {
-      "idx": 246,
+      "idx": 283,
       "date": "2026-12-22",
       "unit_id": "3.79.74",
       "org": "臺北市政府體育局",
@@ -1960,7 +1987,7 @@
       "qualification": ""
     },
     {
-      "idx": 248,
+      "idx": 285,
       "date": "2026-12-22",
       "unit_id": "A.23.2",
       "org": "環境部資源循環署",
@@ -1987,7 +2014,7 @@
       "qualification": ""
     },
     {
-      "idx": 260,
+      "idx": 297,
       "date": "2026-12-22",
       "unit_id": "3.79.11.3",
       "org": "臺北市政府工務局公園路燈工程管理處",
@@ -2014,7 +2041,7 @@
       "qualification": ""
     },
     {
-      "idx": 261,
+      "idx": 298,
       "date": "2026-12-22",
       "unit_id": "3.76.54",
       "org": "臺東縣政府",
@@ -2041,7 +2068,7 @@
       "qualification": ""
     },
     {
-      "idx": 266,
+      "idx": 303,
       "date": "2026-12-22",
       "unit_id": "3.80.11",
       "org": "桃園市政府工務局",
@@ -2068,7 +2095,7 @@
       "qualification": ""
     },
     {
-      "idx": 267,
+      "idx": 304,
       "date": "2026-12-22",
       "unit_id": "3.76.44.27",
       "org": "新竹縣教育研究發展暨網路中心",
@@ -2095,7 +2122,7 @@
       "qualification": ""
     },
     {
-      "idx": 272,
+      "idx": 309,
       "date": "2026-12-22",
       "unit_id": "3.15.26",
       "org": "交通部航港局",
@@ -2122,7 +2149,7 @@
       "qualification": ""
     },
     {
-      "idx": 274,
+      "idx": 311,
       "date": "2026-12-22",
       "unit_id": "3.82.14",
       "org": "新北市政府衛生局",
@@ -2149,7 +2176,7 @@
       "qualification": ""
     },
     {
-      "idx": 281,
+      "idx": 318,
       "date": "2026-12-22",
       "unit_id": "3.79.15.6",
       "org": "臺北市政府環境保護局環保稽查大隊",
@@ -2176,7 +2203,7 @@
       "qualification": ""
     },
     {
-      "idx": 285,
+      "idx": 322,
       "date": "2026-12-22",
       "unit_id": "A.21.1",
       "org": "衛生福利部疾病管制署",
@@ -2200,33 +2227,6 @@
       "bid_bond": "否",
       "doc_fee": "20元",
       "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzM0ODM",
-      "qualification": ""
-    },
-    {
-      "idx": 306,
-      "date": "2026-12-22",
-      "unit_id": "A.19",
-      "org": "農業部",
-      "cno": "116J17",
-      "name": "2027國家農業科學獎選拔及成果發散計畫採購案",
-      "category": "勞務類911-政府行政服務",
-      "method": "公開招標公告",
-      "grade": "B",
-      "reason": "列表資訊不足待確認",
-      "quasi_a": false,
-      "unit_name": "農業科技司（前瞻規劃科）",
-      "contact": "張孝仁",
-      "phone": "(02)23126024",
-      "email": "og6024@moa.gov.tw",
-      "address": "100 臺北市 中正區 南海路37號",
-      "budget": "5,000,000元",
-      "pub_date": "115/12/22",
-      "end_date": "116/01/04 17:00",
-      "award_method": "最有利標",
-      "performance_bond": "否",
-      "bid_bond": "否",
-      "doc_fee": "20元",
-      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzM4Mzc",
       "qualification": ""
     },
     {
@@ -2554,7 +2554,34 @@
       "qualification": ""
     },
     {
-      "idx": 475,
+      "idx": 472,
+      "date": "2026-12-22",
+      "unit_id": "3.9.20",
+      "org": "國立臺灣大學",
+      "cno": "1151458",
+      "name": "學務處網站僑陸組增修案",
+      "category": "勞務類842-軟體執行服務",
+      "method": "公開取得報價單或企劃書公告",
+      "grade": "B",
+      "reason": "列表資訊不足待確認",
+      "quasi_a": false,
+      "unit_name": "採購組",
+      "contact": "林海嫣",
+      "phone": "(02)33662191#202",
+      "email": "haiyenlin167@ntu.edu.tw",
+      "address": "106 臺北市 大安區 羅斯福路4段1號",
+      "budget": "350,364元",
+      "pub_date": "115/12/22",
+      "end_date": "115/12/28 17:00",
+      "award_method": "參考最有利標精神",
+      "performance_bond": "否",
+      "bid_bond": "否",
+      "doc_fee": "73元",
+      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzUwODY",
+      "qualification": ""
+    },
+    {
+      "idx": 476,
       "date": "2026-12-22",
       "unit_id": "3.76.55.55",
       "org": "花蓮縣吉安鄉公所",
@@ -2581,7 +2608,7 @@
       "qualification": ""
     },
     {
-      "idx": 477,
+      "idx": 478,
       "date": "2026-12-22",
       "unit_id": "3.76.57.97.40",
       "org": "基隆市安樂區長樂國民小學",
@@ -2608,7 +2635,7 @@
       "qualification": ""
     },
     {
-      "idx": 481,
+      "idx": 482,
       "date": "2026-12-22",
       "unit_id": "3.76.57.97.35",
       "org": "基隆市信義區東光國民小學",
@@ -2635,7 +2662,7 @@
       "qualification": ""
     },
     {
-      "idx": 482,
+      "idx": 483,
       "date": "2026-12-22",
       "unit_id": "3.97.9.19",
       "org": "高雄市仁武區登發國民小學",
@@ -2662,7 +2689,7 @@
       "qualification": ""
     },
     {
-      "idx": 484,
+      "idx": 485,
       "date": "2026-12-22",
       "unit_id": "3.82.8.89",
       "org": "新北市樹林區武林國民小學",
@@ -2689,7 +2716,7 @@
       "qualification": ""
     },
     {
-      "idx": 496,
+      "idx": 497,
       "date": "2026-12-22",
       "unit_id": "3.82.7.96",
       "org": "新北市三重區正義國民小學",
@@ -2716,7 +2743,7 @@
       "qualification": ""
     },
     {
-      "idx": 497,
+      "idx": 498,
       "date": "2026-12-22",
       "unit_id": "3.80.15",
       "org": "桃園市政府環境保護局",
@@ -2743,30 +2770,30 @@
       "qualification": ""
     },
     {
-      "idx": 499,
+      "idx": 505,
       "date": "2026-12-22",
-      "unit_id": "3.97.5.70",
-      "org": "高雄市立小港國民中學",
-      "cno": "115-009",
-      "name": "高雄市立小港國中116年度事務性工作勞務委外服務",
-      "category": "勞務類911-政府行政服務",
+      "unit_id": "3.76.50",
+      "org": "嘉義縣政府",
+      "cno": "115YA691",
+      "name": "115年度嘉義縣市區汽車客運無障礙服務及性平友善調查",
+      "category": "勞務類865-管理顧問服務",
       "method": "公開取得報價單或企劃書公告",
       "grade": "B",
       "reason": "列表資訊不足待確認",
       "quasi_a": false,
-      "unit_name": "高雄市立小港國民中學",
-      "contact": "葛靜雯",
-      "phone": "(07)8215929#330",
-      "email": "chingwen628@gmail.com",
-      "address": "812 高雄市 小港區 平和南路185號",
-      "budget": "1,135,411元",
+      "unit_name": "建設處",
+      "contact": "道路管理科 鄭立程",
+      "phone": "(05)3622712#6602",
+      "email": "bryan7172@mail.cyhg.gov.tw",
+      "address": "612 嘉義縣 太保市 祥和一路東段1號",
+      "budget": "879,900元",
       "pub_date": "115/12/22",
-      "end_date": "115/12/30 17:00",
+      "end_date": "115/12/30 09:00",
       "award_method": "參考最有利標精神",
       "performance_bond": "否",
       "bid_bond": "否",
-      "doc_fee": "20元",
-      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzUyMTk",
+      "doc_fee": "125元",
+      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzQ4NDI",
       "qualification": ""
     },
     {
@@ -2824,7 +2851,7 @@
       "qualification": ""
     },
     {
-      "idx": 518,
+      "idx": 516,
       "date": "2026-12-22",
       "unit_id": "3.97.9.44",
       "org": "高雄市三民區河堤國民小學",
@@ -2851,7 +2878,7 @@
       "qualification": ""
     },
     {
-      "idx": 521,
+      "idx": 519,
       "date": "2026-12-22",
       "unit_id": "3.82.2.51",
       "org": "新北市五股戶政事務所",
@@ -2878,7 +2905,34 @@
       "qualification": ""
     },
     {
-      "idx": 525,
+      "idx": 523,
+      "date": "2026-12-22",
+      "unit_id": "3.79.14.54",
+      "org": "臺北市松山區健康服務中心",
+      "cno": "11602",
+      "name": "「116年度檔案管理、庶務業務」勞務採購案",
+      "category": "勞務類872-人力派遣服務(勞動派遣服務)",
+      "method": "公開取得報價單或企劃書公告",
+      "grade": "B",
+      "reason": "列表資訊不足待確認",
+      "quasi_a": false,
+      "unit_name": "臺北市松山區健康服務中心",
+      "contact": "郭婕琳",
+      "phone": "(02)27671757#6015",
+      "email": "bc1972@gov.taipei",
+      "address": "105 臺北市 松山區 八德路4段692號6樓",
+      "budget": "1,205,664元",
+      "pub_date": "115/12/22",
+      "end_date": "115/12/28 17:30",
+      "award_method": "參考最有利標精神",
+      "performance_bond": "否",
+      "bid_bond": "否",
+      "doc_fee": "20元",
+      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzQ1NzE",
+      "qualification": ""
+    },
+    {
+      "idx": 524,
       "date": "2026-12-22",
       "unit_id": "3.97.7.4",
       "org": "高雄市苓雅區福康國民小學",
@@ -2905,7 +2959,7 @@
       "qualification": ""
     },
     {
-      "idx": 530,
+      "idx": 529,
       "date": "2026-12-22",
       "unit_id": "3.97.8.23",
       "org": "高雄市岡山區嘉興國民小學",
@@ -2932,7 +2986,7 @@
       "qualification": ""
     },
     {
-      "idx": 533,
+      "idx": 531,
       "date": "2026-12-22",
       "unit_id": "3.97.7.21",
       "org": "高雄市新興區大同國民小學",
@@ -2986,88 +3040,7 @@
       "qualification": ""
     },
     {
-      "idx": 566,
-      "date": "2026-12-22",
-      "unit_id": "3.9.20",
-      "org": "國立臺灣大學",
-      "cno": "1151458",
-      "name": "學務處網站僑陸組增修案",
-      "category": "勞務類842-軟體執行服務",
-      "method": "公開取得報價單或企劃書公告",
-      "grade": "B",
-      "reason": "列表資訊不足待確認",
-      "quasi_a": false,
-      "unit_name": "採購組",
-      "contact": "林海嫣",
-      "phone": "(02)33662191#202",
-      "email": "haiyenlin167@ntu.edu.tw",
-      "address": "106 臺北市 大安區 羅斯福路4段1號",
-      "budget": "350,364元",
-      "pub_date": "115/12/22",
-      "end_date": "115/12/28 17:00",
-      "award_method": "參考最有利標精神",
-      "performance_bond": "否",
-      "bid_bond": "否",
-      "doc_fee": "73元",
-      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzUwODY",
-      "qualification": ""
-    },
-    {
-      "idx": 567,
-      "date": "2026-12-22",
-      "unit_id": "3.76.50",
-      "org": "嘉義縣政府",
-      "cno": "115YA691",
-      "name": "115年度嘉義縣市區汽車客運無障礙服務及性平友善調查",
-      "category": "勞務類865-管理顧問服務",
-      "method": "公開取得報價單或企劃書公告",
-      "grade": "B",
-      "reason": "列表資訊不足待確認",
-      "quasi_a": false,
-      "unit_name": "建設處",
-      "contact": "道路管理科 鄭立程",
-      "phone": "(05)3622712#6602",
-      "email": "bryan7172@mail.cyhg.gov.tw",
-      "address": "612 嘉義縣 太保市 祥和一路東段1號",
-      "budget": "879,900元",
-      "pub_date": "115/12/22",
-      "end_date": "115/12/30 09:00",
-      "award_method": "參考最有利標精神",
-      "performance_bond": "否",
-      "bid_bond": "否",
-      "doc_fee": "125元",
-      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzQ4NDI",
-      "qualification": ""
-    },
-    {
       "idx": 568,
-      "date": "2026-12-22",
-      "unit_id": "3.79.14.54",
-      "org": "臺北市松山區健康服務中心",
-      "cno": "11602",
-      "name": "「116年度檔案管理、庶務業務」勞務採購案",
-      "category": "勞務類872-人力派遣服務(勞動派遣服務)",
-      "method": "公開取得報價單或企劃書公告",
-      "grade": "B",
-      "reason": "列表資訊不足待確認",
-      "quasi_a": false,
-      "unit_name": "臺北市松山區健康服務中心",
-      "contact": "郭婕琳",
-      "phone": "(02)27671757#6015",
-      "email": "bc1972@gov.taipei",
-      "address": "105 臺北市 松山區 八德路4段692號6樓",
-      "budget": "1,205,664元",
-      "pub_date": "115/12/22",
-      "end_date": "115/12/28 17:30",
-      "award_method": "參考最有利標精神",
-      "performance_bond": "否",
-      "bid_bond": "否",
-      "doc_fee": "20元",
-      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzQ1NzE",
-      "qualification": ""
-    },
-    {
-      "idx": 573,
       "date": "2026-12-22",
       "unit_id": "3.97.5.91",
       "org": "高雄市立大樹國民中學",
