@@ -13989,32 +13989,6 @@
   },
   {
     "date": 20261223,
-    "filename": "ttd-71433756",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度校園庶務性人力外包勞務採購案",
-      "category": "勞務類97-其他服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "11601",
-    "dept_name": "臺北市中山區五常國民小學",
-    "award_amount": null,
-    "budget_amount": 1147200,
-    "unit_id": "3.79.7.57",
-    "unit_name": "臺北市中山區五常國民小學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.79.7.57",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.79.7.57&job_number=11601",
-    "unit_url": "/index/unit/3.79.7.57",
-    "url": "/index/case/3.79.7.57/11601/20261223/ttd-71433756",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzM3NTY"
-  },
-  {
-    "date": 20261223,
     "filename": "ttd-71435623",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -15939,32 +15913,6 @@
   },
   {
     "date": 20261223,
-    "filename": "ttd-71437020",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度「中西藥併用諮詢資料庫盤點及精進計畫」",
-      "category": "勞務類911-政府行政服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "M1607237",
-    "dept_name": "秘書處",
-    "award_amount": null,
-    "budget_amount": 1400000,
-    "unit_id": "A.21",
-    "unit_name": "衛生福利部",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=A.21",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=A.21&job_number=M1607237",
-    "unit_url": "/index/unit/A.21",
-    "url": "/index/case/A.21/M1607237/20261223/ttd-71437020",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzcwMjA"
-  },
-  {
-    "date": 20261223,
     "filename": "ttd-71436465",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -16300,32 +16248,6 @@
     "unit_url": "/index/unit/3.9.20",
     "url": "/index/case/3.9.20/1151444/20261223/ttd-71437040",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzcwNDA"
-  },
-  {
-    "date": 20261223,
-    "filename": "ttd-71437079",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "苗栗縣動物收容管理及動物保護案件管理資訊系統",
-      "category": "勞務類843-資料處理服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "115MA012",
-    "dept_name": "苗栗縣動物保護防疫所",
-    "award_amount": null,
-    "budget_amount": 1470000,
-    "unit_id": "3.76.45.34",
-    "unit_name": "苗栗縣動物保護防疫所",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.34",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.34&job_number=115MA012",
-    "unit_url": "/index/unit/3.76.45.34",
-    "url": "/index/case/3.76.45.34/115MA012/20261223/ttd-71437079",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzcwNzk"
   },
   {
     "date": 20261223,
@@ -18019,32 +17941,6 @@
   },
   {
     "date": 20261223,
-    "filename": "ttd-71406344",
-    "brief": {
-      "type": "公開取得報價單或企劃書更正公告",
-      "title": "最高法院116年度資通安全人力駐點服務採購案",
-      "category": "勞務類842-軟體執行服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "115B011",
-    "dept_name": "最高法院",
-    "award_amount": null,
-    "budget_amount": 727441,
-    "unit_id": "5.3",
-    "unit_name": "最高法院",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=5.3",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=5.3&job_number=115B011",
-    "unit_url": "/index/unit/5.3",
-    "url": "/index/case/5.3/115B011/20261223/ttd-71406344",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MDYzNDQ"
-  },
-  {
-    "date": 20261223,
     "filename": "ttd-71427916",
     "brief": {
       "type": "公開取得報價單或企劃書更正公告",
@@ -18302,32 +18198,6 @@
     "unit_url": "/index/unit/3.10.36",
     "url": "/index/case/3.10.36/UKA115079/20261223/ttd-71435022",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzUwMjI"
-  },
-  {
-    "date": 20261223,
-    "filename": "ttd-71434513",
-    "brief": {
-      "type": "公開取得報價單或企劃書更正公告",
-      "title": "115學年度七年級童軍隔宿露營活動勞務採購",
-      "category": "勞務類74-支援及輔助運輸服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "115M28",
-    "dept_name": "基隆市立銘傳國民中學",
-    "award_amount": null,
-    "budget_amount": 1264000,
-    "unit_id": "3.76.57.96.2",
-    "unit_name": "基隆市立銘傳國民中學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.57.96.2",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.57.96.2&job_number=115M28",
-    "unit_url": "/index/unit/3.76.57.96.2",
-    "url": "/index/case/3.76.57.96.2/115M28/20261223/ttd-71434513",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzQ1MTM"
   },
   {
     "date": 20261223,
