@@ -15341,32 +15341,6 @@
   },
   {
     "date": 20261224,
-    "filename": "ttd-71439276",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "116年度臺南市安南區青草國小等二校午餐聯合供應運送",
-      "category": "勞務類71-陸地運輸服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "115ctes10",
-    "dept_name": "臺南市安南區青草國民小學",
-    "award_amount": null,
-    "budget_amount": 220800,
-    "unit_id": "3.95.7.27",
-    "unit_name": "臺南市安南區青草國民小學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.95.7.27",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.95.7.27&job_number=115ctes10",
-    "unit_url": "/index/unit/3.95.7.27",
-    "url": "/index/case/3.95.7.27/115ctes10/20261224/ttd-71439276",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzkyNzY"
-  },
-  {
-    "date": 20261224,
     "filename": "ttd-71437502",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -19735,32 +19709,6 @@
   },
   {
     "date": 20261224,
-    "filename": "ttd-71434513",
-    "brief": {
-      "type": "公開取得報價單或企劃書更正公告",
-      "title": "115學年度七年級童軍隔宿露營活動勞務採購",
-      "category": "勞務類74-支援及輔助運輸服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "115M28",
-    "dept_name": "基隆市立銘傳國民中學",
-    "award_amount": null,
-    "budget_amount": 1264000,
-    "unit_id": "3.76.57.96.2",
-    "unit_name": "基隆市立銘傳國民中學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.57.96.2",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.57.96.2&job_number=115M28",
-    "unit_url": "/index/unit/3.76.57.96.2",
-    "url": "/index/case/3.76.57.96.2/115M28/20261224/ttd-71434513",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzQ1MTM"
-  },
-  {
-    "date": 20261224,
     "filename": "ttd-71406344",
     "brief": {
       "type": "公開取得報價單或企劃書更正公告",
@@ -19784,5 +19732,31 @@
     "unit_url": "/index/unit/5.3",
     "url": "/index/case/5.3/115B011/20261224/ttd-71406344",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MDYzNDQ"
+  },
+  {
+    "date": 20261224,
+    "filename": "ttd-71434513",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "115學年度七年級童軍隔宿露營活動勞務採購",
+      "category": "勞務類74-支援及輔助運輸服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "115M28",
+    "dept_name": "基隆市立銘傳國民中學",
+    "award_amount": null,
+    "budget_amount": 1264000,
+    "unit_id": "3.76.57.96.2",
+    "unit_name": "基隆市立銘傳國民中學",
+    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.57.96.2",
+    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.57.96.2&job_number=115M28",
+    "unit_url": "/index/unit/3.76.57.96.2",
+    "url": "/index/case/3.76.57.96.2/115M28/20261224/ttd-71434513",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzQ1MTM"
   }
 ]
