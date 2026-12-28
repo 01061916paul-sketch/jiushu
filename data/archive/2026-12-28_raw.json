@@ -10089,32 +10089,6 @@
   },
   {
     "date": 20261228,
-    "filename": "ttd-71439219",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "115學年度七年級校外教學活動",
-      "category": "勞務類92-教育服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "1160105",
-    "dept_name": "苗栗縣立明仁國民中學",
-    "award_amount": null,
-    "budget_amount": 535500,
-    "unit_id": "3.76.45.96.14",
-    "unit_name": "苗栗縣立明仁國民中學",
-    "unit_api_url": "http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.45.96.14",
-    "tender_api_url": "http://pcc-api.openfun.app/api/tender?unit_id=3.76.45.96.14&job_number=1160105",
-    "unit_url": "/index/unit/3.76.45.96.14",
-    "url": "/index/case/3.76.45.96.14/1160105/20261228/ttd-71439219",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzkyMTk"
-  },
-  {
-    "date": 20261228,
     "filename": "ttd-71439310",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
