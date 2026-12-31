@@ -1,10 +1,10 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T10:32:23",
+  "updated_at": "2026-12-31T19:04:28",
   "summary": {
-    "total": 695,
+    "total": 693,
     "A": 28,
-    "B": 82,
+    "B": 80,
     "C": 585
   },
   "A": [
@@ -139,7 +139,7 @@
       "qualification": ""
     },
     {
-      "idx": 589,
+      "idx": 588,
       "date": "2026-12-31",
       "unit_id": "3.87.14.1",
       "org": "臺中市食品藥物安全處",
@@ -165,7 +165,7 @@
       "qualification": ""
     },
     {
-      "idx": 624,
+      "idx": 623,
       "date": "2026-12-31",
       "unit_id": "3.76.48.51",
       "org": "南投縣南投市公所",
@@ -451,7 +451,7 @@
       "qualification": ""
     },
     {
-      "idx": 681,
+      "idx": 679,
       "date": "2026-12-31",
       "unit_id": "3.97.42",
       "org": "高雄市政府運動發展局",
@@ -685,7 +685,7 @@
       "qualification": ""
     },
     {
-      "idx": 622,
+      "idx": 621,
       "date": "2026-12-31",
       "unit_id": "3.82.32",
       "org": "新北市政府消防局",
@@ -711,7 +711,7 @@
       "qualification": ""
     },
     {
-      "idx": 654,
+      "idx": 652,
       "date": "2026-12-31",
       "unit_id": "3.97.24",
       "org": "高雄市政府勞工局",
@@ -1117,7 +1117,7 @@
       "qualification": ""
     },
     {
-      "idx": 644,
+      "idx": 642,
       "date": "2026-12-31",
       "unit_id": "3.76.49.63",
       "org": "雲林縣麥寮鄉公所",
@@ -1144,7 +1144,7 @@
       "qualification": ""
     },
     {
-      "idx": 661,
+      "idx": 659,
       "date": "2026-12-31",
       "unit_id": "3.76.49.63",
       "org": "雲林縣麥寮鄉公所",
@@ -1171,7 +1171,7 @@
       "qualification": ""
     },
     {
-      "idx": 695,
+      "idx": 693,
       "date": "2026-12-31",
       "unit_id": "3.76.45.34",
       "org": "苗栗縣動物保護防疫所",
@@ -1196,20 +1196,6 @@
       "doc_fee": "20元",
       "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzcwNzk",
       "qualification": ""
-    },
-    {
-      "idx": 114,
-      "date": "2026-12-31",
-      "unit_id": "3.13.52",
-      "org": "台灣自來水股份有限公司",
-      "cno": "1154F140",
-      "name": "116年評價職位人員、士升員暨高中產學合作畢業生甄試試務工作採購案",
-      "category": "勞務類866-與管理顧問有關之服務",
-      "method": "公開招標公告",
-      "grade": "B",
-      "reason": "列表資訊不足待確認",
-      "quasi_a": false,
-      "detail_error": "The read operation timed out"
     },
     {
       "idx": 244,
@@ -2535,7 +2521,7 @@
       "qualification": ""
     },
     {
-      "idx": 604,
+      "idx": 603,
       "date": "2026-12-31",
       "unit_id": "3.13.15",
       "org": "經濟部標準檢驗局",
@@ -2562,7 +2548,7 @@
       "qualification": ""
     },
     {
-      "idx": 606,
+      "idx": 605,
       "date": "2026-12-31",
       "unit_id": "3.80.8.4",
       "org": "桃園市大溪區員樹林國民小學",
@@ -2589,7 +2575,7 @@
       "qualification": ""
     },
     {
-      "idx": 614,
+      "idx": 613,
       "date": "2026-12-31",
       "unit_id": "3.76.58.97.31",
       "org": "新竹市北區北門國民小學",
@@ -2616,7 +2602,7 @@
       "qualification": ""
     },
     {
-      "idx": 618,
+      "idx": 617,
       "date": "2026-12-31",
       "unit_id": "5.100.2",
       "org": "法官學院",
@@ -2643,7 +2629,7 @@
       "qualification": ""
     },
     {
-      "idx": 620,
+      "idx": 619,
       "date": "2026-12-31",
       "unit_id": "3.95.7.14",
       "org": "臺南市北區大光國民小學",
@@ -2670,7 +2656,7 @@
       "qualification": ""
     },
     {
-      "idx": 623,
+      "idx": 622,
       "date": "2026-12-31",
       "unit_id": "3.82.14.45",
       "org": "新北市土城區衛生所",
@@ -2697,7 +2683,7 @@
       "qualification": ""
     },
     {
-      "idx": 625,
+      "idx": 624,
       "date": "2026-12-31",
       "unit_id": "3.80.8.91",
       "org": "桃園市八德區仁德國民小學",
@@ -2726,33 +2712,6 @@
     {
       "idx": 630,
       "date": "2026-12-31",
-      "unit_id": "3.97.6.26",
-      "org": "高雄市立桃源國民中學",
-      "cno": "TY1151231",
-      "name": "高雄市立桃源國民中學2027赴菲律賓（宿霧）國際教育交流勞務採購",
-      "category": "勞務類74-支援及輔助運輸服務",
-      "method": "公開取得報價單或企劃書公告",
-      "grade": "B",
-      "reason": "列表資訊不足待確認",
-      "quasi_a": false,
-      "unit_name": "高雄市立桃源國民中學",
-      "contact": "吳振源",
-      "phone": "(07)6861133#12",
-      "email": "ty6861133@yahoo.com.tw",
-      "address": "848 高雄市 桃源區 勤和里南橫公路三段201號",
-      "budget": "630,000元",
-      "pub_date": "115/12/31",
-      "end_date": "116/01/05 13:00",
-      "award_method": "參考最有利標精神",
-      "performance_bond": "否",
-      "bid_bond": "否",
-      "doc_fee": "20元",
-      "pcc_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDQ4MzE",
-      "qualification": ""
-    },
-    {
-      "idx": 632,
-      "date": "2026-12-31",
       "unit_id": "3.71.2.63",
       "org": "金門縣採購招標所",
       "cno": "N115320630227",
@@ -2778,7 +2737,7 @@
       "qualification": ""
     },
     {
-      "idx": 648,
+      "idx": 646,
       "date": "2026-12-31",
       "unit_id": "3.82.8.46",
       "org": "新北市淡水區鄧公國民小學",
@@ -2805,7 +2764,7 @@
       "qualification": ""
     },
     {
-      "idx": 655,
+      "idx": 653,
       "date": "2026-12-31",
       "unit_id": "3.82.14.2",
       "org": "新北市政府高齡長期照顧處",
@@ -2832,7 +2791,7 @@
       "qualification": ""
     },
     {
-      "idx": 665,
+      "idx": 663,
       "date": "2026-12-31",
       "unit_id": "3.76.54.60",
       "org": "臺東縣池上鄉公所",
@@ -2859,7 +2818,7 @@
       "qualification": ""
     },
     {
-      "idx": 685,
+      "idx": 683,
       "date": "2026-12-31",
       "unit_id": "3.82.14.36",
       "org": "新北市三芝區衛生所",
@@ -2886,7 +2845,7 @@
       "qualification": ""
     },
     {
-      "idx": 688,
+      "idx": 685,
       "date": "2026-12-31",
       "unit_id": "A.15.1.12",
       "org": "交通部觀光署西拉雅國家風景區管理處",
@@ -2913,7 +2872,7 @@
       "qualification": ""
     },
     {
-      "idx": 690,
+      "idx": 686,
       "date": "2026-12-31",
       "unit_id": "3.31",
       "org": "國軍退除役官兵輔導委員會",

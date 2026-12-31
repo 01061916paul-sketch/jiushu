@@ -15003,32 +15003,6 @@
   },
   {
     "date": 20261231,
-    "filename": "ttd-71444080",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "113年屏東縣來義鄉義林部落聚會所就地合法化改善工程委託監造技術服務",
-      "category": "勞務類521-建築施工服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "1151230",
-    "dept_name": "屏東縣來義鄉公所",
-    "award_amount": null,
-    "budget_amount": 897471,
-    "unit_id": "3.76.53.80",
-    "unit_name": "屏東縣來義鄉公所",
-    "unit_api_url": "https://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.53.80",
-    "tender_api_url": "https://pcc-api.openfun.app/api/tender?unit_id=3.76.53.80&job_number=1151230",
-    "unit_url": "/index/unit/3.76.53.80",
-    "url": "/index/case/3.76.53.80/1151230/20261231/ttd-71444080",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDQwODA"
-  },
-  {
-    "date": 20261231,
     "filename": "ttd-71444403",
     "brief": {
       "type": "公開取得報價單或企劃書公告",
@@ -16352,32 +16326,6 @@
     "unit_url": "/index/unit/3.80.7.64",
     "url": "/index/case/3.80.7.64/C070611513/20261231/ttd-71444666",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDQ2NjY"
-  },
-  {
-    "date": 20261231,
-    "filename": "ttd-71444831",
-    "brief": {
-      "type": "公開取得報價單或企劃書公告",
-      "title": "高雄市立桃源國民中學2027赴菲律賓（宿霧）國際教育交流勞務採購",
-      "category": "勞務類74-支援及輔助運輸服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "TY1151231",
-    "dept_name": "高雄市立桃源國民中學",
-    "award_amount": null,
-    "budget_amount": 630000,
-    "unit_id": "3.97.6.26",
-    "unit_name": "高雄市立桃源國民中學",
-    "unit_api_url": "https://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.6.26",
-    "tender_api_url": "https://pcc-api.openfun.app/api/tender?unit_id=3.97.6.26&job_number=TY1151231",
-    "unit_url": "/index/unit/3.97.6.26",
-    "url": "/index/case/3.97.6.26/TY1151231/20261231/ttd-71444831",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDQ4MzE"
   },
   {
     "date": 20261231,
@@ -17837,32 +17785,6 @@
   },
   {
     "date": 20261231,
-    "filename": "ttd-71443348",
-    "brief": {
-      "type": "公開取得報價單或企劃書更正公告",
-      "title": "116年資訊設備暨資安維護服務勞務採購案",
-      "category": "勞務類841-與電腦硬體安裝有關之顧問服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "11602",
-    "dept_name": "秘書室",
-    "award_amount": null,
-    "budget_amount": 1115000,
-    "unit_id": "A.19.100.2",
-    "unit_name": "農業部苗栗區農業改良場",
-    "unit_api_url": "https://pcc-api.openfun.app/api/listbyunit?unit_id=A.19.100.2",
-    "tender_api_url": "https://pcc-api.openfun.app/api/tender?unit_id=A.19.100.2&job_number=11602",
-    "unit_url": "/index/unit/A.19.100.2",
-    "url": "/index/case/A.19.100.2/11602/20261231/ttd-71443348",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDMzNDg"
-  },
-  {
-    "date": 20261231,
     "filename": "ttd-71433328",
     "brief": {
       "type": "公開取得報價單或企劃書更正公告",
@@ -17886,32 +17808,6 @@
     "unit_url": "/index/unit/A.15.1.12",
     "url": "/index/case/A.15.1.12/11614005/20261231/ttd-71433328",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzMzMjg"
-  },
-  {
-    "date": 20261231,
-    "filename": "ttd-71443547",
-    "brief": {
-      "type": "公開取得報價單或企劃書更正公告",
-      "title": "116年度實際耕作者從農工作認定作業計畫承攬採購案",
-      "category": "勞務類911-政府行政服務",
-      "companies": {
-        "ids": [],
-        "names": [],
-        "id_key": {},
-        "name_key": {}
-      }
-    },
-    "job_number": "11606",
-    "dept_name": "農業推廣科",
-    "award_amount": null,
-    "budget_amount": 760350,
-    "unit_id": "A.19.100.2",
-    "unit_name": "農業部苗栗區農業改良場",
-    "unit_api_url": "https://pcc-api.openfun.app/api/listbyunit?unit_id=A.19.100.2",
-    "tender_api_url": "https://pcc-api.openfun.app/api/tender?unit_id=A.19.100.2&job_number=11606",
-    "unit_url": "/index/unit/A.19.100.2",
-    "url": "/index/case/A.19.100.2/11606/20261231/ttd-71443547",
-    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDM1NDc"
   },
   {
     "date": 20261231,
@@ -18016,6 +17912,58 @@
     "unit_url": "/index/unit/3.76.42.54",
     "url": "/index/case/3.76.42.54/TA1160105/20261231/ttd-71443303",
     "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDMzMDM"
+  },
+  {
+    "date": 20261231,
+    "filename": "ttd-71443547",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "116年度實際耕作者從農工作認定作業計畫承攬採購案",
+      "category": "勞務類911-政府行政服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11606",
+    "dept_name": "農業推廣科",
+    "award_amount": null,
+    "budget_amount": 760350,
+    "unit_id": "A.19.100.2",
+    "unit_name": "農業部苗栗區農業改良場",
+    "unit_api_url": "https://pcc-api.openfun.app/api/listbyunit?unit_id=A.19.100.2",
+    "tender_api_url": "https://pcc-api.openfun.app/api/tender?unit_id=A.19.100.2&job_number=11606",
+    "unit_url": "/index/unit/A.19.100.2",
+    "url": "/index/case/A.19.100.2/11606/20261231/ttd-71443547",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDM1NDc"
+  },
+  {
+    "date": 20261231,
+    "filename": "ttd-71443348",
+    "brief": {
+      "type": "公開取得報價單或企劃書更正公告",
+      "title": "116年資訊設備暨資安維護服務勞務採購案",
+      "category": "勞務類841-與電腦硬體安裝有關之顧問服務",
+      "companies": {
+        "ids": [],
+        "names": [],
+        "id_key": {},
+        "name_key": {}
+      }
+    },
+    "job_number": "11602",
+    "dept_name": "秘書室",
+    "award_amount": null,
+    "budget_amount": 1115000,
+    "unit_id": "A.19.100.2",
+    "unit_name": "農業部苗栗區農業改良場",
+    "unit_api_url": "https://pcc-api.openfun.app/api/listbyunit?unit_id=A.19.100.2",
+    "tender_api_url": "https://pcc-api.openfun.app/api/tender?unit_id=A.19.100.2&job_number=11602",
+    "unit_url": "/index/unit/A.19.100.2",
+    "url": "/index/case/A.19.100.2/11602/20261231/ttd-71443348",
+    "source_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDMzNDg"
   },
   {
     "date": 20261231,
